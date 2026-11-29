@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [HMD’s new $113 phone has one real feature: A Non-English AI Assistant](<https://www.yankodesign.com/2026/11/26/hmds-new-113-phone-has-one-real-feature-a-non-english-ai-assistant/>)
+### 1. [Report links Alice Huang to Chinese firms with smuggled Nvidia chips](<https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/>)
 
-**Yanko Design** · News · Nov 26, 2026
+**SiliconANGLE** · News · Nov 28, 2026
 
-HMD’s ₹9,999 Rise pairs entry-level hardware with Indus, a voice assistant from Bengaluru-based Sarvam AI that HMD says supports 22 Indian languages and runs on servers hosted in India.
+Bloomberg’s review of Chinese regulatory documents and company filings linked the Yangtze River Delta Project to Megaspeed, which Alice Huang formerly headed, and identified Chinese firms reporting restricted Nvidia systems at the site.
 
-[Read article →](<https://www.yankodesign.com/2026/11/26/hmds-new-113-phone-has-one-real-feature-a-non-english-ai-assistant/>)
-
----
-
-### 2. [Report sheds light on China ties of some US-based Nvidia partners](<https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/>)
-
-**SiliconANGLE** · News · Nov 26, 2026
-
-A C4ADS investigation commissioned by CBS News reported connections between several Nvidia partners or server firms and China-linked companies or export-control concerns.
-
-[Read article →](<https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/>)
+[Read article →](<https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/>)
 
 ---
 
-### 3. [OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug](<https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/>)
+### 2. [CVE-2026-138004 - TRENDnet TEW-751DR/TEW-733GR UPnP Igd Control Endpoint soap.cgi soapcgi&#95;main os command injection](<https://cvefeed.io/vuln/detail/CVE-2026-138004>)
 
-**BleepingComputer** · News · Nov 26, 2026
+**Latest High/Critical Vulnerabilitiy Feed** · News · Nov 27, 2026
 
-OpenAI fixed a billing bug that had undercounted usage for GPT-6.2 Astra and Sol. OpenAI says the same work will now consume more of a plan’s allowance: compared with the prior week, users will reach limits 40% faster on Astra and 25% faster on Sol.
+CVE-2026-138004 is reported as a critical (10.0) remote OS command injection vulnerability affecting TRENDnet TEW-751DR and TEW-733GR devices running version 1.03B01. The issue is attributed to manipulation of the &#96;service&#96; argument in &#96;soapcgi&#95;main&#96; at &#96;/soap.cgi&#96;, within the UPnP Igd Control Endpoint.
 
-[Read article →](<https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/>)
-
----
-
-### 4. [The Haywood Securities Case Exposes a Blind Spot in Compliance Technology](<https://hackernoon.com/the-haywood-securities-case-exposes-a-blind-spot-in-compliance-technology?source=rss>)
-
-**HackerNoon** · Article · Nov 26, 2026
-
-The Haywood Securities case shows that identifying compliance risk does not ensure it is acted on.
-
-[Read article →](<https://hackernoon.com/the-haywood-securities-case-exposes-a-blind-spot-in-compliance-technology?source=rss>)
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-138004>)
 
 ---
 
-### 5. [Another Split Flap Display You Can Print Yourself](<https://hackaday.com/2026/11/26/another-split-flap-display-you-can-print-yourself/>)
+### 3. [Hackers reportedly breach key US Air Force cloud platform](<https://siliconangle.com/2026/11/27/hackers-reportedly-breach-key-us-air-force-cloud-platform/>)
 
-**Hackaday** · Article · Nov 26, 2026
+**SiliconANGLE** · News · Nov 27, 2026
 
-OpenFlaps is an open-source, 3D-printed split flap display project controlled by a Raspberry Pi Pico W.
+Reuters, citing three people familiar with the matter, reported that hackers accessed Cloud One’s control plane through a software vulnerability.
 
-[Read article →](<https://hackaday.com/2026/11/26/another-split-flap-display-you-can-print-yourself/>)
+[Read article →](<https://siliconangle.com/2026/11/27/hackers-reportedly-breach-key-us-air-force-cloud-platform/>)
+
+---
+
+### 4. [Mozilla Thanks Users For New Features in Firefox 161: Site-Specific VPN and Keyboard Shortcuts](<https://news.slashdot.org/story/26/11/27/2025251/mozilla-thanks-users-for-new-features-in-firefox-161-site-specific-vpn-and-keyboard-shortcuts>)
+
+**Slashdot** · Release
+
+Firefox 161 adds site-by-site controls for its built-in VPN, custom keyboard shortcuts set through about:keyboard, and JPEG XL support that previews the full image while it downloads. VPN data is described as unlimited through January.
+
+[Read article →](<https://news.slashdot.org/story/26/11/27/2025251/mozilla-thanks-users-for-new-features-in-firefox-161-site-specific-vpn-and-keyboard-shortcuts>)
+
+---
+
+### 5. [New "Earthqaic" Gallium3D Driver Merged For Mesa 27.0](<https://www.phoronix.com/news/Earthqaic-Gallium3D-Mesa-27.0>)
+
+**Phoronix** · News · Nov 27, 2026
+
+Earthqaic is a Qualcomm-developed Gallium3D driver for QAIC Cloud AI accelerators, aimed at AI workloads through Teflon and Rusticl rather than conventional graphics.
+
+[Read article →](<https://www.phoronix.com/news/Earthqaic-Gallium3D-Mesa-27.0>)
 
 
 ---
 
-Updated 2026-11-28 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-11-29 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
