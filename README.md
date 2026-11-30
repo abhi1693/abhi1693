@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Report links Alice Huang to Chinese firms with smuggled Nvidia chips](<https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/>)
+### 1. [More Cyberattacks. But Will They Force Us To Better Secure Our Systems?](<https://it.slashdot.org/story/26/11/28/2321253/more-cyberattacks-but-will-they-force-us-to-better-secure-our-systems>)
 
-**SiliconANGLE** · News · Nov 28, 2026
+**Slashdot** · Opinion
 
-Bloomberg’s review of Chinese regulatory documents and company filings linked the Yangtze River Delta Project to Megaspeed, which Alice Huang formerly headed, and identified Chinese firms reporting restricted Nvidia systems at the site.
+The excerpt reports recent cyberattacks affecting U.S. agencies, the UK's pension and benefit systems, SAP, College Board tools, and 1Password; some officials and College Board attributed a possible role to AI, though the attacks' organization remains unclear.
 
-[Read article →](<https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/>)
-
----
-
-### 2. [CVE-2026-138004 - TRENDnet TEW-751DR/TEW-733GR UPnP Igd Control Endpoint soap.cgi soapcgi&#95;main os command injection](<https://cvefeed.io/vuln/detail/CVE-2026-138004>)
-
-**Latest High/Critical Vulnerabilitiy Feed** · News · Nov 27, 2026
-
-CVE-2026-138004 is reported as a critical (10.0) remote OS command injection vulnerability affecting TRENDnet TEW-751DR and TEW-733GR devices running version 1.03B01. The issue is attributed to manipulation of the &#96;service&#96; argument in &#96;soapcgi&#95;main&#96; at &#96;/soap.cgi&#96;, within the UPnP Igd Control Endpoint.
-
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-138004>)
+[Read article →](<https://it.slashdot.org/story/26/11/28/2321253/more-cyberattacks-but-will-they-force-us-to-better-secure-our-systems>)
 
 ---
 
-### 3. [Hackers reportedly breach key US Air Force cloud platform](<https://siliconangle.com/2026/11/27/hackers-reportedly-breach-key-us-air-force-cloud-platform/>)
+### 2. [How to debug MCP server connection failures in Claude Code](<https://nirmata.com/2026/11/30/how-to-debug-mcp-server-connection-failures-in-claude-code/>)
 
-**SiliconANGLE** · News · Nov 27, 2026
+**Nirmata** · Tutorial
 
-Reuters, citing three people familiar with the matter, reported that hackers accessed Cloud One’s control plane through a software vulnerability.
+Start with &#96;claude mcp list&#96; and &#96;claude mcp get &#96; to identify a failed server and inspect its Issue detail; a generic Connection error may require the debug log because the status omits details.
 
-[Read article →](<https://siliconangle.com/2026/11/27/hackers-reportedly-breach-key-us-air-force-cloud-platform/>)
-
----
-
-### 4. [Mozilla Thanks Users For New Features in Firefox 161: Site-Specific VPN and Keyboard Shortcuts](<https://news.slashdot.org/story/26/11/27/2025251/mozilla-thanks-users-for-new-features-in-firefox-161-site-specific-vpn-and-keyboard-shortcuts>)
-
-**Slashdot** · Release
-
-Firefox 161 adds site-by-site controls for its built-in VPN, custom keyboard shortcuts set through about:keyboard, and JPEG XL support that previews the full image while it downloads. VPN data is described as unlimited through January.
-
-[Read article →](<https://news.slashdot.org/story/26/11/27/2025251/mozilla-thanks-users-for-new-features-in-firefox-161-site-specific-vpn-and-keyboard-shortcuts>)
+[Read article →](<https://nirmata.com/2026/11/30/how-to-debug-mcp-server-connection-failures-in-claude-code/>)
 
 ---
 
-### 5. [New "Earthqaic" Gallium3D Driver Merged For Mesa 27.0](<https://www.phoronix.com/news/Earthqaic-Gallium3D-Mesa-27.0>)
+### 3. [AI Enthusiast Replaces Linux With a Fast 24KB Assembly OS That Boots In 74 Milliseconds](<https://tech.slashdot.org/story/26/11/28/2121225/ai-enthusiast-replaces-linux-with-a-fast-24kb-assembly-os-that-boots-in-74-milliseconds>)
 
-**Phoronix** · News · Nov 27, 2026
+**Slashdot** · News
 
-Earthqaic is a Qualcomm-developed Gallium3D driver for QAIC Cloud AI accelerators, aimed at AI workloads through Teflon and Rusticl rather than conventional graphics.
+Alexey Fateev’s 24 KB bare-metal OS, written in assembly without Linux, Windows, C, Rust, or libc, boots in a reported 74 milliseconds and runs Qwen3-0.6B Q8&#95;0, a 649 MB model. The excerpt reports inference up to 54% faster, though it gives no benchmark conditions.
 
-[Read article →](<https://www.phoronix.com/news/Earthqaic-Gallium3D-Mesa-27.0>)
+[Read article →](<https://tech.slashdot.org/story/26/11/28/2121225/ai-enthusiast-replaces-linux-with-a-fast-24kb-assembly-os-that-boots-in-74-milliseconds>)
+
+---
+
+### 4. [FARTing Packets Over the Mountains with LinHT SDR](<https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/>)
+
+**Hackaday** · News · Nov 28, 2026
+
+FART is a TCP/IP packet networking protocol that makes the LinHT handheld SDR’s SX1255 modem appear to a laptop as a USB network adapter, letting standard networking software run over the 70cm amateur band.
+
+[Read article →](<https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/>)
+
+---
+
+### 5. [FreeBSD 15.2-RC1 Brings Last Minute Fixes](<https://www.phoronix.com/news/FreeBSD-15.2-RC1>)
+
+**Phoronix** · Release · Nov 28, 2026
+
+FreeBSD 15.2-RC1, the only planned release candidate, includes fixes for EC2 booting on the largest Intel bare-metal instances by enabling IOMMU interrupt remapping, along with sound, USB MIDI, TCP, OpenZFS, ACPI, and arm64 loader fixes. The DVD image now uses the release package set.
+
+[Read article →](<https://www.phoronix.com/news/FreeBSD-15.2-RC1>)
 
 
 ---
 
-Updated 2026-11-29 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-11-30 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
