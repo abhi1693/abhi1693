@@ -91,7 +91,37 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [More Cyberattacks. But Will They Force Us To Better Secure Our Systems?](<https://it.slashdot.org/story/26/11/28/2321253/more-cyberattacks-but-will-they-force-us-to-better-secure-our-systems>)
+### 1. [A Week of Symfony #1039 (November 23–29, 2026)](<https://symfony.com/blog/a-week-of-symfony-1039-november-23-29-2026>)
+
+**Symfony** · Release · Nov 29, 2026
+
+Symfony 8.2.0 reached stable release this week, alongside maintenance updates for Symfony 5.4, 6.4, 7.4 and 8.1, plus Twig 3.31.0, Twig 4.0.0-beta1 and Symfony UX 3.8.
+
+[Read article →](<https://symfony.com/blog/a-week-of-symfony-1039-november-23-29-2026>)
+
+---
+
+### 2. [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](<https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/>)
+
+**SecurityWeek** · News · Nov 29, 2026
+
+A person familiar with the incident said hackers infiltrated the Air Force’s Cloud One platform in early 2026, but the breach did not affect mission critical or classified systems.
+
+[Read article →](<https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/>)
+
+---
+
+### 3. [New in Symfony 8.2: Misc Changes (Part 1)](<https://symfony.com/blog/new-in-symfony-8-2-misc-changes-part-1>)
+
+**Symfony** · Release · Nov 29, 2026
+
+Symfony 8.2 adds practical APIs and configuration across several components. PropertyAccess can read wildcard paths across iterable values when wildcard reads are enabled; results gain a nesting level per wildcard and do not preserve keys, and wildcard writes throw.
+
+[Read article →](<https://symfony.com/blog/new-in-symfony-8-2-misc-changes-part-1>)
+
+---
+
+### 4. [More Cyberattacks. But Will They Force Us To Better Secure Our Systems?](<https://it.slashdot.org/story/26/11/28/2321253/more-cyberattacks-but-will-they-force-us-to-better-secure-our-systems>)
 
 **Slashdot** · Opinion
 
@@ -101,45 +131,15 @@ The excerpt reports recent cyberattacks affecting U.S. agencies, the UK's pensio
 
 ---
 
-### 2. [How to debug MCP server connection failures in Claude Code](<https://nirmata.com/2026/11/30/how-to-debug-mcp-server-connection-failures-in-claude-code/>)
+### 5. [ESP32 DevKit Becomes Retro-Style Desk Gadget](<https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/>)
 
-**Nirmata** · Tutorial
+**Hackaday** · Article · Nov 29, 2026
 
-Start with &#96;claude mcp list&#96; and &#96;claude mcp get &#96; to identify a failed server and inspect its Issue detail; a generic Connection error may require the debug log because the status omits details.
+Phosphor turns a Waveshare ESP32-S3-Touch-LCD-3.49 dev board into a retro-styled desk gadget. It uses the board’s 640×172 touchscreen, buttons and accelerometer for a clock, timer, weather display, internet radio and games; in blackjack, a knock on the desk triggers a hit-or-sit choice.
 
-[Read article →](<https://nirmata.com/2026/11/30/how-to-debug-mcp-server-connection-failures-in-claude-code/>)
-
----
-
-### 3. [AI Enthusiast Replaces Linux With a Fast 24KB Assembly OS That Boots In 74 Milliseconds](<https://tech.slashdot.org/story/26/11/28/2121225/ai-enthusiast-replaces-linux-with-a-fast-24kb-assembly-os-that-boots-in-74-milliseconds>)
-
-**Slashdot** · News
-
-Alexey Fateev’s 24 KB bare-metal OS, written in assembly without Linux, Windows, C, Rust, or libc, boots in a reported 74 milliseconds and runs Qwen3-0.6B Q8&#95;0, a 649 MB model. The excerpt reports inference up to 54% faster, though it gives no benchmark conditions.
-
-[Read article →](<https://tech.slashdot.org/story/26/11/28/2121225/ai-enthusiast-replaces-linux-with-a-fast-24kb-assembly-os-that-boots-in-74-milliseconds>)
-
----
-
-### 4. [FARTing Packets Over the Mountains with LinHT SDR](<https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/>)
-
-**Hackaday** · News · Nov 28, 2026
-
-FART is a TCP/IP packet networking protocol that makes the LinHT handheld SDR’s SX1255 modem appear to a laptop as a USB network adapter, letting standard networking software run over the 70cm amateur band.
-
-[Read article →](<https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/>)
-
----
-
-### 5. [FreeBSD 15.2-RC1 Brings Last Minute Fixes](<https://www.phoronix.com/news/FreeBSD-15.2-RC1>)
-
-**Phoronix** · Release · Nov 28, 2026
-
-FreeBSD 15.2-RC1, the only planned release candidate, includes fixes for EC2 booting on the largest Intel bare-metal instances by enabling IOMMU interrupt remapping, along with sound, USB MIDI, TCP, OpenZFS, ACPI, and arm64 loader fixes. The DVD image now uses the release package set.
-
-[Read article →](<https://www.phoronix.com/news/FreeBSD-15.2-RC1>)
+[Read article →](<https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/>)
 
 
 ---
 
-Updated 2026-11-30 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-01 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
