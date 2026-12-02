@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [A Week of Symfony #1039 (November 23–29, 2026)](<https://symfony.com/blog/a-week-of-symfony-1039-november-23-29-2026>)
+### 1. [Migrating virtual machines to Red Hat OpenShift Service on AWS](<https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws>)
 
-**Symfony** · Release · Nov 29, 2026
+**Red Hat Blog** · Article · Nov 26, 2026
 
-Symfony 8.2.0 reached stable release this week, alongside maintenance updates for Symfony 5.4, 6.4, 7.4 and 8.1, plus Twig 3.31.0, Twig 4.0.0-beta1 and Symfony UX 3.8.
+Red Hat OpenShift Virtualization is included with ROSA, allowing organizations to move VMs onto a managed hybrid cloud application platform and modernize at their own pace.
 
-[Read article →](<https://symfony.com/blog/a-week-of-symfony-1039-november-23-29-2026>)
-
----
-
-### 2. [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](<https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/>)
-
-**SecurityWeek** · News · Nov 29, 2026
-
-A person familiar with the incident said hackers infiltrated the Air Force’s Cloud One platform in early 2026, but the breach did not affect mission critical or classified systems.
-
-[Read article →](<https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/>)
+[Read article →](<https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws>)
 
 ---
 
-### 3. [New in Symfony 8.2: Misc Changes (Part 1)](<https://symfony.com/blog/new-in-symfony-8-2-misc-changes-part-1>)
+### 2. [Burnham calls for global action on AI to avoid ‘significant harm’](<https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm>)
 
-**Symfony** · Release · Nov 29, 2026
+**The Guardian | Technology** · News · Nov 30, 2026
 
-Symfony 8.2 adds practical APIs and configuration across several components. PropertyAccess can read wildcard paths across iterable values when wildcard reads are enabled; results gain a nesting level per wildcard and do not preserve keys, and wildcard writes throw.
+Andy Burnham called for global AI guardrails to keep humans in control, citing government advisers’ warning that AI capabilities may outpace oversight and the AI-enabled cyberattack that disrupted UK welfare services.
 
-[Read article →](<https://symfony.com/blog/new-in-symfony-8-2-misc-changes-part-1>)
-
----
-
-### 4. [More Cyberattacks. But Will They Force Us To Better Secure Our Systems?](<https://it.slashdot.org/story/26/11/28/2321253/more-cyberattacks-but-will-they-force-us-to-better-secure-our-systems>)
-
-**Slashdot** · Opinion
-
-The excerpt reports recent cyberattacks affecting U.S. agencies, the UK's pension and benefit systems, SAP, College Board tools, and 1Password; some officials and College Board attributed a possible role to AI, though the attacks' organization remains unclear.
-
-[Read article →](<https://it.slashdot.org/story/26/11/28/2321253/more-cyberattacks-but-will-they-force-us-to-better-secure-our-systems>)
+[Read article →](<https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm>)
 
 ---
 
-### 5. [ESP32 DevKit Becomes Retro-Style Desk Gadget](<https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/>)
+### 3. [Ship Tracking On The Commodore 128](<https://hackaday.com/2026/11/30/ship-tracking-on-the-commodore-128/>)
 
-**Hackaday** · Article · Nov 29, 2026
+**Hackaday** · News · Nov 30, 2026
 
-Phosphor turns a Waveshare ESP32-S3-Touch-LCD-3.49 dev board into a retro-styled desk gadget. It uses the board’s 640×172 touchscreen, buttons and accelerometer for a clock, timer, weather display, internet radio and games; in blackjack, a knock on the desk triggers a hit-or-sit choice.
+AIS4CBM brings ship tracking to the Commodore 128, but the 38,400 bps AIS feed exceeds the stock machine’s serial-port capability. Its creator first buffered data with an Arduino, then switched to a SwiftLink/Turbo-232-style cartridge for faster serial reads.
 
-[Read article →](<https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/>)
+[Read article →](<https://hackaday.com/2026/11/30/ship-tracking-on-the-commodore-128/>)
+
+---
+
+### 4. [Anthropic to announce it has cracked advanced data protection encryption](<https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers>)
+
+**The Guardian | Technology** · News · Nov 30, 2026
+
+Anthropic is reported to have found a quantum algorithm that could break ML-KEM, a widely used encryption standard designed to withstand future quantum computers.
+
+[Read article →](<https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers>)
+
+---
+
+### 5. [Amazon is taking on Microsoft Office with AWS Quick Docs, Sheets, and Slides](<https://www.techspot.com/news/114754-amazon-bets-ai-agents-challenge-microsoft-office-google.html>)
+
+**TechSpot** · News · Nov 30, 2026
+
+AWS Quick is expanding into AI-assisted document, spreadsheet, and presentation tools built for people and AI agents to work together. Quick Sheets reportedly has 500 functions and can update files in real time; Amazon says Quick Docs is already widely used internally.
+
+[Read article →](<https://www.techspot.com/news/114754-amazon-bets-ai-agents-challenge-microsoft-office-google.html>)
 
 
 ---
 
-Updated 2026-12-01 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-02 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
