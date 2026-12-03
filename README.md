@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Migrating virtual machines to Red Hat OpenShift Service on AWS](<https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws>)
+### 1. [CVE-2026-59378 - Authentication Bypass under Actuator Health Endpoints on Jersey](<https://cvefeed.io/vuln/detail/CVE-2026-59378>)
 
-**Red Hat Blog** · Article · Nov 26, 2026
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 02, 2026
 
-Red Hat OpenShift Virtualization is included with ROSA, allowing organizations to move VMs onto a managed hybrid cloud application platform and modernize at their own pace.
+The advisory describes a high-severity authentication bypass (CVSS 8.2) in certain Spring Boot applications. The stated conditions are a Jersey-based application with Actuator and Spring Security using its default configuration, where the health endpoint and an authentication-required JAX-RS resource share a path.
 
-[Read article →](<https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws>)
-
----
-
-### 2. [Burnham calls for global action on AI to avoid ‘significant harm’](<https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm>)
-
-**The Guardian | Technology** · News · Nov 30, 2026
-
-Andy Burnham called for global AI guardrails to keep humans in control, citing government advisers’ warning that AI capabilities may outpace oversight and the AI-enabled cyberattack that disrupted UK welfare services.
-
-[Read article →](<https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm>)
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-59378>)
 
 ---
 
-### 3. [Ship Tracking On The Commodore 128](<https://hackaday.com/2026/11/30/ship-tracking-on-the-commodore-128/>)
+### 2. [CVE-2026-59367 - Embedded Test LDAP Server Binds to All Network Interfaces with a Hardcoded Administrative Credential in Spring LDAP](<https://cvefeed.io/vuln/detail/CVE-2026-59367>)
 
-**Hackaday** · News · Nov 30, 2026
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 02, 2026
 
-AIS4CBM brings ship tracking to the Commodore 128, but the 38,400 bps AIS feed exceeds the stock machine’s serial-port capability. Its creator first buffered data with an Arduino, then switched to a SwiftLink/Turbo-232-style cartridge for faster serial reads.
+CVE-2026-59367 concerns Spring LDAP’s &#96;spring-ldap-test&#96; embedded LDAP server: it listens on all host network interfaces and uses a fixed, publicly known administrative credential.
 
-[Read article →](<https://hackaday.com/2026/11/30/ship-tracking-on-the-commodore-128/>)
-
----
-
-### 4. [Anthropic to announce it has cracked advanced data protection encryption](<https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers>)
-
-**The Guardian | Technology** · News · Nov 30, 2026
-
-Anthropic is reported to have found a quantum algorithm that could break ML-KEM, a widely used encryption standard designed to withstand future quantum computers.
-
-[Read article →](<https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers>)
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-59367>)
 
 ---
 
-### 5. [Amazon is taking on Microsoft Office with AWS Quick Docs, Sheets, and Slides](<https://www.techspot.com/news/114754-amazon-bets-ai-agents-challenge-microsoft-office-google.html>)
+### 3. [Osaic Wealth Data Breach Affects 3.3 Million Individuals](<https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/>)
 
-**TechSpot** · News · Nov 30, 2026
+**SecurityWeek** · News · Dec 02, 2026
 
-AWS Quick is expanding into AI-assisted document, spreadsheet, and presentation tools built for people and AI agents to work together. Quick Sheets reportedly has 500 functions and can update files in real time; Amazon says Quick Docs is already widely used internally.
+Osaic Wealth reported that an attacker accessed its systems from November 1 to November 9, with evidence of potential unauthorized access discovered on November 9.
 
-[Read article →](<https://www.techspot.com/news/114754-amazon-bets-ai-agents-challenge-microsoft-office-google.html>)
+[Read article →](<https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/>)
+
+---
+
+### 4. [itch.io Plans a February 2027 Games Festival After Steam Next Fest Cancellation](<https://joho-todai.com/en/itchio-new-game-festival-2027-february/>)
+
+**Joho no Todai** · News · Dec 02, 2026
+
+itch.io plans a late-February 2027 festival for new games, demos, and substantial updates to released games, offering developers another showcase after Steam canceled its February Steam Next Fest. Submissions are due February 15 at 6 p.m. UTC.
+
+[Read article →](<https://joho-todai.com/en/itchio-new-game-festival-2027-february/>)
+
+---
+
+### 5. [‘A line in the sand’: how Andy Burnham woke up to AI risks](<https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards>)
+
+**The Guardian | Technology** · News · Dec 02, 2026
+
+After an AI-enabled cyberattack disrupted the Department for Work and Pensions’ online system, Andy Burnham called for humans to remain in control of AI, more transparency, and independent verification of how developers manage risks.
+
+[Read article →](<https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards>)
 
 
 ---
 
-Updated 2026-12-02 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-03 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
