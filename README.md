@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [CVE-2026-59378 - Authentication Bypass under Actuator Health Endpoints on Jersey](<https://cvefeed.io/vuln/detail/CVE-2026-59378>)
+### 1. [Chrome and Edge May Stutter After a Windows 11 26H2 Update, With Similar Symptoms on 25H2](<https://joho-todai.com/en/windows-11-26h2-chrome-edge-stuttering-issue/>)
 
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 02, 2026
+**Joho no Todai** · News · Dec 03, 2026
 
-The advisory describes a high-severity authentication bypass (CVSS 8.2) in certain Spring Boot applications. The stated conditions are a Jersey-based application with Actuator and Spring Security using its default configuration, where the health endpoint and an authentication-required JAX-RS resource share a path.
+Windows 11 users report video stutter in Chrome and Edge, sometimes alongside scrolling or typed text appearing only after a freeze; Firefox often plays smoothly on affected systems. Reports span 26H2 and 25H2, but do not establish a shared cause.
 
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-59378>)
-
----
-
-### 2. [CVE-2026-59367 - Embedded Test LDAP Server Binds to All Network Interfaces with a Hardcoded Administrative Credential in Spring LDAP](<https://cvefeed.io/vuln/detail/CVE-2026-59367>)
-
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 02, 2026
-
-CVE-2026-59367 concerns Spring LDAP’s &#96;spring-ldap-test&#96; embedded LDAP server: it listens on all host network interfaces and uses a fixed, publicly known administrative credential.
-
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-59367>)
+[Read article →](<https://joho-todai.com/en/windows-11-26h2-chrome-edge-stuttering-issue/>)
 
 ---
 
-### 3. [Osaic Wealth Data Breach Affects 3.3 Million Individuals](<https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/>)
+### 2. [30 years of change. One credential still leads](<https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/>)
 
-**SecurityWeek** · News · Dec 02, 2026
+**Help Net Security** · Article · Dec 03, 2026
 
-Osaic Wealth reported that an attacker accessed its systems from November 1 to November 9, with evidence of potential unauthorized access discovered on November 9.
+CISSP’s article presents the credential’s staying power as grounded in breadth, verified experience, and ongoing learning. It covers eight security domains and requires at least five years of paid work across two or more domains; the article says this combines technical knowledge with strategic judgment.
 
-[Read article →](<https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/>)
-
----
-
-### 4. [itch.io Plans a February 2027 Games Festival After Steam Next Fest Cancellation](<https://joho-todai.com/en/itchio-new-game-festival-2027-february/>)
-
-**Joho no Todai** · News · Dec 02, 2026
-
-itch.io plans a late-February 2027 festival for new games, demos, and substantial updates to released games, offering developers another showcase after Steam canceled its February Steam Next Fest. Submissions are due February 15 at 6 p.m. UTC.
-
-[Read article →](<https://joho-todai.com/en/itchio-new-game-festival-2027-february/>)
+[Read article →](<https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/>)
 
 ---
 
-### 5. [‘A line in the sand’: how Andy Burnham woke up to AI risks](<https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards>)
+### 3. [Firefox 163 Is Set to Add Per-PC Sync Settings for Work and Personal Devices](<https://joho-todai.com/en/firefox-163-sync-settings-per-device/>)
 
-**The Guardian | Technology** · News · Dec 02, 2026
+**Joho no Todai** · Article · Dec 03, 2026
 
-After an AI-enabled cyberattack disrupted the Department for Work and Pensions’ online system, Andy Burnham called for humans to remain in control of AI, more transparency, and independent verification of how developers manage risks.
+Firefox 163 for Windows, macOS, and Linux is planned to let each desktop PC on the same Mozilla account choose its own sync data. Users could sync bookmarks and passwords on work and personal PCs while limiting browsing history to personal devices.
 
-[Read article →](<https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards>)
+[Read article →](<https://joho-todai.com/en/firefox-163-sync-settings-per-device/>)
+
+---
+
+### 4. [Enterprise ransom demands nearly double with median hitting $2 million](<https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report/>)
+
+**Help Net Security** · News · Dec 03, 2026
+
+Sophos’s 2026 survey reports a median enterprise ransom demand of $2 million and a median payment of $1.54 million; the median demand nearly doubled, while the median share of the demand paid fell for a second year.
+
+[Read article →](<https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report/>)
+
+---
+
+### 5. [Cross-Platform Evaluation of Reasoning Capabilities in Foundation Models](<https://arxiv.org/abs/2510.26732>)
+
+**arXiv: Artificial Intelligence** · Article · Dec 03, 2026
+
+The paper evaluates reasoning across MareNostrum 5, Nebius AI Studio, and a university node with eight H200 GPUs, using 15 foundation models and 79 problems across eight academic domains.
+
+[Read article →](<https://arxiv.org/abs/2510.26732>)
 
 
 ---
 
-Updated 2026-12-03 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-04 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
