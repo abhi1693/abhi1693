@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Chrome and Edge May Stutter After a Windows 11 26H2 Update, With Similar Symptoms on 25H2](<https://joho-todai.com/en/windows-11-26h2-chrome-edge-stuttering-issue/>)
+### 1. [Fake Meta Ads Manager apps in App Store stole Facebook accounts](<https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/>)
 
-**Joho no Todai** · News · Dec 03, 2026
+**BleepingComputer** · News · Dec 03, 2026
 
-Windows 11 users report video stutter in Chrome and Edge, sometimes alongside scrolling or typed text appearing only after a freeze; Firefox often plays smoothly on affected systems. Reports span 26H2 and 25H2, but do not establish a shared cause.
+Apple removed 19 App Store apps that impersonated Meta Ads Manager and stole access to Facebook accounts. Some appeared as paid search results above Meta’s official app.
 
-[Read article →](<https://joho-todai.com/en/windows-11-26h2-chrome-edge-stuttering-issue/>)
-
----
-
-### 2. [30 years of change. One credential still leads](<https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/>)
-
-**Help Net Security** · Article · Dec 03, 2026
-
-CISSP’s article presents the credential’s staying power as grounded in breadth, verified experience, and ongoing learning. It covers eight security domains and requires at least five years of paid work across two or more domains; the article says this combines technical knowledge with strategic judgment.
-
-[Read article →](<https://www.helpnetsecurity.com/2026/12/03/isc2-cissp-certification/>)
+[Read article →](<https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/>)
 
 ---
 
-### 3. [Firefox 163 Is Set to Add Per-PC Sync Settings for Work and Personal Devices](<https://joho-todai.com/en/firefox-163-sync-settings-per-device/>)
+### 2. [AI-accelerated attacks shrink a company takeover to four hours](<https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/>)
 
-**Joho no Todai** · Article · Dec 03, 2026
+**SiliconANGLE** · News · Dec 03, 2026
 
-Firefox 163 for Windows, macOS, and Linux is planned to let each desktop PC on the same Mozilla account choose its own sync data. Users could sync bookmarks and passwords on work and personal PCs while limiting browsing history to personal devices.
+The excerpt reports that attackers can move from reconnaissance to taking control of a company in four hours, while conventional patching may take longer.
 
-[Read article →](<https://joho-todai.com/en/firefox-163-sync-settings-per-device/>)
-
----
-
-### 4. [Enterprise ransom demands nearly double with median hitting $2 million](<https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report/>)
-
-**Help Net Security** · News · Dec 03, 2026
-
-Sophos’s 2026 survey reports a median enterprise ransom demand of $2 million and a median payment of $1.54 million; the median demand nearly doubled, while the median share of the demand paid fell for a second year.
-
-[Read article →](<https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report/>)
+[Read article →](<https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/>)
 
 ---
 
-### 5. [Cross-Platform Evaluation of Reasoning Capabilities in Foundation Models](<https://arxiv.org/abs/2510.26732>)
+### 3. [AI attackers now strike in minutes, making safe patching at speed critical](<https://siliconangle.com/2026/12/03/ai-attackers-strike-minutes-safe-patching-awsreinvent/>)
 
-**arXiv: Artificial Intelligence** · Article · Dec 03, 2026
+**SiliconANGLE** · News · Dec 03, 2026
 
-The paper evaluates reasoning across MareNostrum 5, Nebius AI Studio, and a university node with eight H200 GPUs, using 15 foundation models and 79 problems across eight academic domains.
+IBM’s Tyler Lynch says AI-assisted attacks can turn stolen credentials into active threats within minutes, while fast patching poses special risks for regulated organizations when fixes could disrupt production.
 
-[Read article →](<https://arxiv.org/abs/2510.26732>)
+[Read article →](<https://siliconangle.com/2026/12/03/ai-attackers-strike-minutes-safe-patching-awsreinvent/>)
+
+---
+
+### 4. [Alpine Linux 3.25 Released With Linux 7.3 Kernel, PostgreSQL 19 Default](<https://www.phoronix.com/news/Alpine-Linux-3.25>)
+
+**Phoronix** · Release · Dec 03, 2026
+
+Alpine Linux 3.25 moves from Linux 6.18 LTS to Linux 7.3, which the release identifies as its “linux-lts” kernel; the excerpt says Linux 7.3 was expected to become this year’s LTS, though kernel.org had not yet officially declared it.
+
+[Read article →](<https://www.phoronix.com/news/Alpine-Linux-3.25>)
+
+---
+
+### 5. [Kioxia XD8 E1.S 1.92TB SSD Review](<https://www.servethehome.com/kioxia-xd8-e1-s-1-92tb-ssd-review/>)
+
+**ServeTheHome** · Article · Dec 03, 2026
+
+Kioxia’s XD8 is a PCIe Gen5 E1.S SSD aimed at read-heavy data center workloads where compact drive size leaves more room for CPUs and accelerators.
+
+[Read article →](<https://www.servethehome.com/kioxia-xd8-e1-s-1-92tb-ssd-review/>)
 
 
 ---
 
-Updated 2026-12-04 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-05 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
