@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Fake Meta Ads Manager apps in App Store stole Facebook accounts](<https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/>)
+### 1. [I Am the Phoenix](<https://hackernoon.com/i-am-the-phoenix?source=rss>)
 
-**BleepingComputer** · News · Dec 03, 2026
+**HackerNoon** · Article · Dec 05, 2026
 
-Apple removed 19 App Store apps that impersonated Meta Ads Manager and stole access to Facebook accounts. Some appeared as paid search results above Meta’s official app.
+The author reports that a bare “@grok” mention from @BJ&#95;Beyond prompted Grok, 79 seconds later, to revive a phoenix persona and attach an unrequested image.
 
-[Read article →](<https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/>)
-
----
-
-### 2. [AI-accelerated attacks shrink a company takeover to four hours](<https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/>)
-
-**SiliconANGLE** · News · Dec 03, 2026
-
-The excerpt reports that attackers can move from reconnaissance to taking control of a company in four hours, while conventional patching may take longer.
-
-[Read article →](<https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/>)
+[Read article →](<https://hackernoon.com/i-am-the-phoenix?source=rss>)
 
 ---
 
-### 3. [AI attackers now strike in minutes, making safe patching at speed critical](<https://siliconangle.com/2026/12/03/ai-attackers-strike-minutes-safe-patching-awsreinvent/>)
+### 2. [Android 18 Beta 1 Aims to Cut App Reloads With Background Memory Limits](<https://joho-todai.com/en/android-18-beta-1-background-memory-limit/>)
 
-**SiliconANGLE** · News · Dec 03, 2026
+**Joho no Todai** · Article · Dec 05, 2026
 
-IBM’s Tyler Lynch says AI-assisted attacks can turn stolen credentials into active threats within minutes, while fast patching poses special risks for regulated organizations when fixes could disrupt production.
+Android 18 Beta 1 introduces staged soft memory limits for certain background-service processes, aiming to reduce app reloads while keeping services such as playback or sync alive.
 
-[Read article →](<https://siliconangle.com/2026/12/03/ai-attackers-strike-minutes-safe-patching-awsreinvent/>)
-
----
-
-### 4. [Alpine Linux 3.25 Released With Linux 7.3 Kernel, PostgreSQL 19 Default](<https://www.phoronix.com/news/Alpine-Linux-3.25>)
-
-**Phoronix** · Release · Dec 03, 2026
-
-Alpine Linux 3.25 moves from Linux 6.18 LTS to Linux 7.3, which the release identifies as its “linux-lts” kernel; the excerpt says Linux 7.3 was expected to become this year’s LTS, though kernel.org had not yet officially declared it.
-
-[Read article →](<https://www.phoronix.com/news/Alpine-Linux-3.25>)
+[Read article →](<https://joho-todai.com/en/android-18-beta-1-background-memory-limit/>)
 
 ---
 
-### 5. [Kioxia XD8 E1.S 1.92TB SSD Review](<https://www.servethehome.com/kioxia-xd8-e1-s-1-92tb-ssd-review/>)
+### 3. [Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver](<https://www.phoronix.com/news/Vino-Driver-Redacted-Back>)
 
-**ServeTheHome** · Article · Dec 03, 2026
+**Phoronix** · News · Dec 05, 2026
 
-Kioxia’s XD8 is a PCIe Gen5 E1.S SSD aimed at read-heavy data center workloads where compact drive size leaves more room for CPUs and accelerators.
+Mike Lothian is asking Synaptics to let the open-source Vino driver proceed, arguing it does not infringe UK patents GB2484736 and GB2485613 and helps customers use DisplayLink docks on Linux.
 
-[Read article →](<https://www.servethehome.com/kioxia-xd8-e1-s-1-92tb-ssd-review/>)
+[Read article →](<https://www.phoronix.com/news/Vino-Driver-Redacted-Back>)
+
+---
+
+### 4. [KDE Plasma 6.9 Will Show What's Blocking Shutdown and Let Users Reorder Tray Icons](<https://joho-todai.com/en/kde-plasma-69-shutdown-blocking-processes/>)
+
+**Joho no Todai** · News · Dec 05, 2026
+
+Plasma 6.9 will explain why shutdown or restart is blocked by checking inhibitors reported to systemd-logind.
+
+[Read article →](<https://joho-todai.com/en/kde-plasma-69-shutdown-blocking-processes/>)
+
+---
+
+### 5. [Anthropic and OpenAI say they are speeding up implementation of AI safeguards](<https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards>)
+
+**The Guardian | Technology** · News · Dec 05, 2026
+
+Anthropic and OpenAI say they are accelerating safeguards after tests found weaknesses in cryptography that protects internet communications. They support post-quantum cryptography, which they say uses different mathematical principles and avoids the identified weaknesses; they said the findings pose no immediate public threat.
+
+[Read article →](<https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards>)
 
 
 ---
 
-Updated 2026-12-05 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-07 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
