@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [I Am the Phoenix](<https://hackernoon.com/i-am-the-phoenix?source=rss>)
+### 1. [AI employee startup Viktor bags $100M in fresh funding](<https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/>)
 
-**HackerNoon** · Article · Dec 05, 2026
+**SiliconANGLE** · News · Dec 07, 2026
 
-The author reports that a bare “@grok” mention from @BJ&#95;Beyond prompted Grok, 79 seconds later, to revive a phoenix persona and attach an unrequested image.
+Viktor, also known as Zeta AI Inc., raised a $100 million Series B led by DST Global at a reported $2 billion valuation, ten months after its founding.
 
-[Read article →](<https://hackernoon.com/i-am-the-phoenix?source=rss>)
-
----
-
-### 2. [Android 18 Beta 1 Aims to Cut App Reloads With Background Memory Limits](<https://joho-todai.com/en/android-18-beta-1-background-memory-limit/>)
-
-**Joho no Todai** · Article · Dec 05, 2026
-
-Android 18 Beta 1 introduces staged soft memory limits for certain background-service processes, aiming to reduce app reloads while keeping services such as playback or sync alive.
-
-[Read article →](<https://joho-todai.com/en/android-18-beta-1-background-memory-limit/>)
+[Read article →](<https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/>)
 
 ---
 
-### 3. [Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver](<https://www.phoronix.com/news/Vino-Driver-Redacted-Back>)
+### 2. [94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure](<https://hackernoon.com/94percent-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure?source=rss>)
 
-**Phoronix** · News · Dec 05, 2026
+**HackerNoon** · News · Dec 07, 2026
 
-Mike Lothian is asking Synaptics to let the open-source Vino driver proceed, arguing it does not infringe UK patents GB2484736 and GB2485613 and helps customers use DisplayLink docks on Linux.
+Panorays’ scan of more than 600 enterprises found that overall PHP2Shell exposure declined over one month, but direct vendor risk persisted: 94% of enterprises still had at least one exposed directly contracted vendor, unchanged from October.
 
-[Read article →](<https://www.phoronix.com/news/Vino-Driver-Redacted-Back>)
-
----
-
-### 4. [KDE Plasma 6.9 Will Show What's Blocking Shutdown and Let Users Reorder Tray Icons](<https://joho-todai.com/en/kde-plasma-69-shutdown-blocking-processes/>)
-
-**Joho no Todai** · News · Dec 05, 2026
-
-Plasma 6.9 will explain why shutdown or restart is blocked by checking inhibitors reported to systemd-logind.
-
-[Read article →](<https://joho-todai.com/en/kde-plasma-69-shutdown-blocking-processes/>)
+[Read article →](<https://hackernoon.com/94percent-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure?source=rss>)
 
 ---
 
-### 5. [Anthropic and OpenAI say they are speeding up implementation of AI safeguards](<https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards>)
+### 3. [SteamVR Boosts Streamed Visual Quality &#38; Adds Passthrough Chroma Key Support](<https://www.uploadvr.com/steamvr-boosts-streamed-visual-quality-adds-passthrough-chroma-key-support/>)
 
-**The Guardian | Technology** · News · Dec 05, 2026
+**UploadVR** · News · Dec 07, 2026
 
-Anthropic and OpenAI say they are accelerating safeguards after tests found weaknesses in cryptography that protects internet communications. They support post-quantum cryptography, which they say uses different mathematical principles and avoids the identified weaknesses; they said the findings pose no immediate public threat.
+SteamVR 2.19 improves streamed VR image quality with sharper color and detail, clearer text and overlays, and refinements to eye-tracked foveation. It raises the recommended render scale to 1.5 (targeting 1.4× panel resolution), which may reduce performance on lower-end GPUs; users can restore 1.0×.
 
-[Read article →](<https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards>)
+[Read article →](<https://www.uploadvr.com/steamvr-boosts-streamed-visual-quality-adds-passthrough-chroma-key-support/>)
+
+---
+
+### 4. [Kafka Beyond the Basics: Surviving Hot Partitions, Rebalance Storms, and Consumer Lag](<https://hackernoon.com/kafka-beyond-the-basics-surviving-hot-partitions-rebalance-storms-and-consumer-lag?source=rss>)
+
+**HackerNoon** · Article · Dec 07, 2026
+
+Kafka production bottlenecks can stall a partition or destabilize a consumer group even when cluster-wide health looks normal. The excerpt recommends sizing partitions for peak bursts and processing capacity, using CooperativeStickyAssignor and conservative max.poll.records to reduce rebalance loops, and checking per-partition lag for hot keys.
+
+[Read article →](<https://hackernoon.com/kafka-beyond-the-basics-surviving-hot-partitions-rebalance-storms-and-consumer-lag?source=rss>)
+
+---
+
+### 5. [What's the biggest tech acquisition in history?](<https://www.techspot.com/trivia/79-biggest-tech-acquisition-history/>)
+
+**TechSpot** · Article · Dec 07, 2026
+
+Microsoft’s $68.7 billion acquisition of Activision Blizzard is identified as the largest completed tech buyout, ahead of Dell’s $67 billion EMC deal.
+
+[Read article →](<https://www.techspot.com/trivia/79-biggest-tech-acquisition-history/>)
 
 
 ---
 
-Updated 2026-12-07 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-08 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
