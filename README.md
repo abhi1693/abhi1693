@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [AI employee startup Viktor bags $100M in fresh funding](<https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/>)
+### 1. [UK Social Media Restrictions for Under-16s to Start May 26, 2027: Redesigns Could Take Services Out of Scope](<https://joho-todai.com/en/uk-under-16-sns-ban-may-26-2027/>)
 
-**SiliconANGLE** · News · Dec 07, 2026
+**Joho no Todai** · News · Dec 08, 2026
 
-Viktor, also known as Zeta AI Inc., raised a $100 million Series B led by DST Global at a reported $2 billion valuation, ten months after its founding.
+The UK plans to bring under-16 social media account restrictions into force on May 26, 2027. Covered services must use highly effective age checks; coverage depends on feeds with infinite scroll or prominent social interaction paired with features that encourage continued use.
 
-[Read article →](<https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/>)
-
----
-
-### 2. [94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure](<https://hackernoon.com/94percent-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure?source=rss>)
-
-**HackerNoon** · News · Dec 07, 2026
-
-Panorays’ scan of more than 600 enterprises found that overall PHP2Shell exposure declined over one month, but direct vendor risk persisted: 94% of enterprises still had at least one exposed directly contracted vendor, unchanged from October.
-
-[Read article →](<https://hackernoon.com/94percent-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure?source=rss>)
+[Read article →](<https://joho-todai.com/en/uk-under-16-sns-ban-may-26-2027/>)
 
 ---
 
-### 3. [SteamVR Boosts Streamed Visual Quality &#38; Adds Passthrough Chroma Key Support](<https://www.uploadvr.com/steamvr-boosts-streamed-visual-quality-adds-passthrough-chroma-key-support/>)
+### 2. [AMD's FastFlowLM NPU Backend For Ryzen AI Now "Fully Open-Source"](<https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source>)
 
-**UploadVR** · News · Dec 07, 2026
+**Phoronix** · News · Dec 08, 2026
 
-SteamVR 2.19 improves streamed VR image quality with sharper color and detail, clearer text and overlays, and refinements to eye-tracked foveation. It raises the recommended render scale to 1.5 (targeting 1.4× panel resolution), which may reduce performance on lower-end GPUs; users can restore 1.0×.
+FastFlowLM’s Ryzen AI NPU backend is now described as fully open source: the engine libraries, NPU kernels (.xclbin), and weight converter are in the flm-dev-kit directory, with build instructions.
 
-[Read article →](<https://www.uploadvr.com/steamvr-boosts-streamed-visual-quality-adds-passthrough-chroma-key-support/>)
-
----
-
-### 4. [Kafka Beyond the Basics: Surviving Hot Partitions, Rebalance Storms, and Consumer Lag](<https://hackernoon.com/kafka-beyond-the-basics-surviving-hot-partitions-rebalance-storms-and-consumer-lag?source=rss>)
-
-**HackerNoon** · Article · Dec 07, 2026
-
-Kafka production bottlenecks can stall a partition or destabilize a consumer group even when cluster-wide health looks normal. The excerpt recommends sizing partitions for peak bursts and processing capacity, using CooperativeStickyAssignor and conservative max.poll.records to reduce rebalance loops, and checking per-partition lag for hot keys.
-
-[Read article →](<https://hackernoon.com/kafka-beyond-the-basics-surviving-hot-partitions-rebalance-storms-and-consumer-lag?source=rss>)
+[Read article →](<https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source>)
 
 ---
 
-### 5. [What's the biggest tech acquisition in history?](<https://www.techspot.com/trivia/79-biggest-tech-acquisition-history/>)
+### 3. [AARP takes systems offline over AI-related security concerns](<https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/>)
 
-**TechSpot** · Article · Dec 07, 2026
+**BleepingComputer** · News · Dec 08, 2026
 
-Microsoft’s $68.7 billion acquisition of Activision Blizzard is identified as the largest completed tech buyout, ahead of Dell’s $67 billion EMC deal.
+AARP deliberately took some online systems offline as a precaution while strengthening safeguards amid rapid changes in AI. The disruption affects member account access, AARP Rewards, online renewals, and registration for some events.
 
-[Read article →](<https://www.techspot.com/trivia/79-biggest-tech-acquisition-history/>)
+[Read article →](<https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/>)
+
+---
+
+### 4. [CVE-2026-146728 - D-Link DCS-931L alphapd setSystemNetwork os command injection](<https://cvefeed.io/vuln/detail/CVE-2026-146728>)
+
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 08, 2026
+
+D-Link DCS-931L firmware versions 1.12.02 and 1.12.03 have a critical OS command injection flaw in alphapd’s setSystemNetwork function: manipulating the BonjourName argument can trigger the vulnerability remotely. The exploit has been released publicly.
+
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-146728>)
+
+---
+
+### 5. [CVE-2026-144465 - Payload 3.0.0 before 3.89.0 Missing Authorization via Payload Jobs Collection](<https://cvefeed.io/vuln/detail/CVE-2026-144465>)
+
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 08, 2026
+
+Payload 3.0.0 before 3.89.0 and 4.0.0-canary.0 before canary.29 allow any logged-in user to create, read, update, or delete internal job documents through REST and GraphQL because the jobs collection defines no access rules.
+
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-144465>)
 
 
 ---
 
-Updated 2026-12-08 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-09 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
