@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [UK Social Media Restrictions for Under-16s to Start May 26, 2027: Redesigns Could Take Services Out of Scope](<https://joho-todai.com/en/uk-under-16-sns-ban-may-26-2027/>)
+### 1. [OneNote for the Web Is Set to Get Dark Mode in January 2027: The Windows 10 App Got It in 2019](<https://joho-todai.com/en/onenote-web-dark-mode-2027-january/>)
 
-**Joho no Todai** · News · Dec 08, 2026
+**Joho no Todai** · News · Dec 09, 2026
 
-The UK plans to bring under-16 social media account restrictions into force on May 26, 2027. Covered services must use highly effective age checks; coverage depends on feeds with infinite scroll or prominent social interaction paired with features that encourage continued use.
+Microsoft plans to begin rolling out dark mode for OneNote for the web in January 2027 to the worldwide standard commercial cloud, though the roadmap date may change.
 
-[Read article →](<https://joho-todai.com/en/uk-under-16-sns-ban-may-26-2027/>)
-
----
-
-### 2. [AMD's FastFlowLM NPU Backend For Ryzen AI Now "Fully Open-Source"](<https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source>)
-
-**Phoronix** · News · Dec 08, 2026
-
-FastFlowLM’s Ryzen AI NPU backend is now described as fully open source: the engine libraries, NPU kernels (.xclbin), and weight converter are in the flm-dev-kit directory, with build instructions.
-
-[Read article →](<https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source>)
+[Read article →](<https://joho-todai.com/en/onenote-web-dark-mode-2027-january/>)
 
 ---
 
-### 3. [AARP takes systems offline over AI-related security concerns](<https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/>)
+### 2. [AI agent governance has an off switch problem](<https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/>)
 
-**BleepingComputer** · News · Dec 08, 2026
+**Help Net Security** · News · Dec 09, 2026
 
-AARP deliberately took some online systems offline as a precaution while strengthening safeguards amid rapid changes in AI. The disruption affects member account access, AARP Rewards, online renewals, and registration for some events.
+In Gather’s survey of 214 leaders, two-thirds said they could not shut down an AI agent in a single action.
 
-[Read article →](<https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/>)
-
----
-
-### 4. [CVE-2026-146728 - D-Link DCS-931L alphapd setSystemNetwork os command injection](<https://cvefeed.io/vuln/detail/CVE-2026-146728>)
-
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 08, 2026
-
-D-Link DCS-931L firmware versions 1.12.02 and 1.12.03 have a critical OS command injection flaw in alphapd’s setSystemNetwork function: manipulating the BonjourName argument can trigger the vulnerability remotely. The exploit has been released publicly.
-
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-146728>)
+[Read article →](<https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/>)
 
 ---
 
-### 5. [CVE-2026-144465 - Payload 3.0.0 before 3.89.0 Missing Authorization via Payload Jobs Collection](<https://cvefeed.io/vuln/detail/CVE-2026-144465>)
+### 3. [CVE-2026-141258 - Notebook attachments are served as HTML on the Livebook origin, so an imported notebook can run code on the host when a link is clicked](<https://cvefeed.io/vuln/detail/CVE-2026-141258>)
 
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 08, 2026
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 09, 2026
 
-Payload 3.0.0 before 3.89.0 and 4.0.0-canary.0 before canary.29 allow any logged-in user to create, read, update, or delete internal job documents through REST and GraphQL because the jobs collection defines no access rules.
+CVE-2026-141258 (CVSS 8.9, high) allows an attacker to run script in a signed-in Livebook user's session when the user clicks a link to an HTML attachment in a notebook imported from a URL.
 
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-144465>)
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-141258>)
+
+---
+
+### 4. [ChatGPT Dots Get Dedicated Email Addresses for Assigning Work Without Connecting an Inbox](<https://joho-todai.com/en/chatgpt-dots-dedicated-email-ai-tasks/>)
+
+**Joho no Todai** · News · Dec 09, 2026
+
+Dots get individual email addresses so Pro and Business users can assign work by forwarding selected messages and attachments, without connecting a Gmail or Outlook inbox.
+
+[Read article →](<https://joho-todai.com/en/chatgpt-dots-dedicated-email-ai-tasks/>)
+
+---
+
+### 5. [CVE-2026-144747 - Comparisons with a nil parameter match null and missing fields in mongodb&#95;ecto](<https://cvefeed.io/vuln/detail/CVE-2026-144747>)
+
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 09, 2026
+
+In mongodb&#95;ecto, Ecto comparisons that receive nil can become MongoDB filters matching documents where a field is null or missing. This differs from SQL adapters, where the same comparison with NULL matches no rows.
+
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-144747>)
 
 
 ---
 
-Updated 2026-12-09 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-10 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
