@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [OneNote for the Web Is Set to Get Dark Mode in January 2027: The Windows 10 App Got It in 2019](<https://joho-todai.com/en/onenote-web-dark-mode-2027-january/>)
+### 1. [Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist](<https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/>)
 
-**Joho no Todai** · News · Dec 09, 2026
+**SiliconANGLE** · News · Dec 10, 2026
 
-Microsoft plans to begin rolling out dark mode for OneNote for the web in January 2027 to the worldwide standard commercial cloud, though the roadmap date may change.
+Claude Duet has left research preview and its waitlist is lifted. The standalone agent checks connected email, calendar and other tools throughout the day, sends a morning brief, and can carry out objectives through an ongoing conversation.
 
-[Read article →](<https://joho-todai.com/en/onenote-web-dark-mode-2027-january/>)
-
----
-
-### 2. [AI agent governance has an off switch problem](<https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/>)
-
-**Help Net Security** · News · Dec 09, 2026
-
-In Gather’s survey of 214 leaders, two-thirds said they could not shut down an AI agent in a single action.
-
-[Read article →](<https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/>)
+[Read article →](<https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/>)
 
 ---
 
-### 3. [CVE-2026-141258 - Notebook attachments are served as HTML on the Livebook origin, so an imported notebook can run code on the host when a link is clicked](<https://cvefeed.io/vuln/detail/CVE-2026-141258>)
+### 2. [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](<https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/>)
 
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 09, 2026
+**BleepingComputer** · News · Dec 10, 2026
 
-CVE-2026-141258 (CVSS 8.9, high) allows an attacker to run script in a signed-in Livebook user's session when the user clicks a link to an HTML attachment in a notebook imported from a URL.
+Palo Alto Networks says attackers are attempting to exploit CVE-2026-0342, a high-severity PAN-OS flaw caused by improper signature verification in SAML authentication.
 
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-141258>)
-
----
-
-### 4. [ChatGPT Dots Get Dedicated Email Addresses for Assigning Work Without Connecting an Inbox](<https://joho-todai.com/en/chatgpt-dots-dedicated-email-ai-tasks/>)
-
-**Joho no Todai** · News · Dec 09, 2026
-
-Dots get individual email addresses so Pro and Business users can assign work by forwarding selected messages and attachments, without connecting a Gmail or Outlook inbox.
-
-[Read article →](<https://joho-todai.com/en/chatgpt-dots-dedicated-email-ai-tasks/>)
+[Read article →](<https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/>)
 
 ---
 
-### 5. [CVE-2026-144747 - Comparisons with a nil parameter match null and missing fields in mongodb&#95;ecto](<https://cvefeed.io/vuln/detail/CVE-2026-144747>)
+### 3. [Databricks launches Genie for Financial Services to tie AI agents to a firm’s own data](<https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/>)
 
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 09, 2026
+**SiliconANGLE** · News · Dec 10, 2026
 
-In mongodb&#95;ecto, Ecto comparisons that receive nil can become MongoDB filters matching documents where a field is null or missing. This differs from SQL adapters, where the same comparison with NULL matches no rows.
+Databricks’ Genie for Financial Services gives AI agents packaged finance context that firms map to their own data and definitions. Its five read-only Context Engines cover bank credit risk, finance and treasury, anti-money laundering, insurance underwriting and actuarial work, and investment research.
 
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-144747>)
+[Read article →](<https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/>)
+
+---
+
+### 4. [CVE-2026-149921 - Improper input validation in GridFS file operations in the MongoDB Python Driver](<https://cvefeed.io/vuln/detail/CVE-2026-149921>)
+
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 10, 2026
+
+The MongoDB Python Driver’s GridFS file API does not check that caller-supplied file names have the expected type before using them in database queries.
+
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-149921>)
+
+---
+
+### 5. [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](<https://it.slashdot.org/story/26/12/10/2039218/microsoft-patches-1300-flaws-warns-of-exchange-zero-day>)
+
+**Slashdot** · News
+
+Microsoft’s final Patch Tuesday of 2026 addressed 1,326 vulnerabilities, 105 rated critical, while an actively exploited Outlook Web Access zero-day (CVE-2026-145693) remained unpatched and could let attackers read or send email from vulnerable Exchange mailboxes.
+
+[Read article →](<https://it.slashdot.org/story/26/12/10/2039218/microsoft-patches-1300-flaws-warns-of-exchange-zero-day>)
 
 
 ---
 
-Updated 2026-12-10 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-11 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
