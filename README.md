@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist](<https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/>)
+### 1. [MS-DOS Emulator Geardox 0.0.8 Improves How It Handles Failed Saves](<https://joho-todai.com/en/geardox-0-0-8-save-failure-improvements/>)
 
-**SiliconANGLE** · News · Dec 10, 2026
+**Joho no Todai** · Release · Dec 12, 2026
 
-Claude Duet has left research preview and its waitlist is lifted. The standalone agent checks connected email, calendar and other tools throughout the day, sends a morning brief, and can carry out objectives through an ongoing conversation.
+Geardox 0.0.8 improves Gravis UltraSound and EGA emulation and fixes a Windows bug when overwriting saves by closing the source file during writeback.
 
-[Read article →](<https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/>)
-
----
-
-### 2. [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](<https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/>)
-
-**BleepingComputer** · News · Dec 10, 2026
-
-Palo Alto Networks says attackers are attempting to exploit CVE-2026-0342, a high-severity PAN-OS flaw caused by improper signature verification in SAML authentication.
-
-[Read article →](<https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/>)
+[Read article →](<https://joho-todai.com/en/geardox-0-0-8-save-failure-improvements/>)
 
 ---
 
-### 3. [Databricks launches Genie for Financial Services to tie AI agents to a firm’s own data](<https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/>)
+### 2. [Western Digital's TrackFlex unlocks 25% more HDD storage by switching between CMR and SMR recording](<https://www.techspot.com/news/114934-western-digital-trackflex-tech-unlocks-25-more-hdd.html>)
 
-**SiliconANGLE** · News · Dec 10, 2026
+**TechSpot** · News · Dec 12, 2026
 
-Databricks’ Genie for Financial Services gives AI agents packaged finance context that firms map to their own data and definitions. Its five read-only Context Engines cover bank credit risk, finance and treasury, anti-money laundering, insurance underwriting and actuarial work, and investment research.
+Western Digital’s TrackFlex lets supported HDDs switch between UltraSMR and CMR, aiming to make higher-capacity SMR easier for data centers to adopt.
 
-[Read article →](<https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/>)
-
----
-
-### 4. [CVE-2026-149921 - Improper input validation in GridFS file operations in the MongoDB Python Driver](<https://cvefeed.io/vuln/detail/CVE-2026-149921>)
-
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 10, 2026
-
-The MongoDB Python Driver’s GridFS file API does not check that caller-supplied file names have the expected type before using them in database queries.
-
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-149921>)
+[Read article →](<https://www.techspot.com/news/114934-western-digital-trackflex-tech-unlocks-25-more-hdd.html>)
 
 ---
 
-### 5. [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](<https://it.slashdot.org/story/26/12/10/2039218/microsoft-patches-1300-flaws-warns-of-exchange-zero-day>)
+### 3. [Mainline Linux Support Proposed for the 2018 Galaxy A6, With a Wi-Fi Patch Showing 60x Faster Uploads](<https://joho-todai.com/en/galaxy-a6-linux-kernel-wifi-60x-speed/>)
 
-**Slashdot** · News
+**Joho no Todai** · News · Dec 12, 2026
 
-Microsoft’s final Patch Tuesday of 2026 addressed 1,326 vulnerabilities, 105 rated critical, while an actively exploited Outlook Web Access zero-day (CVE-2026-145693) remained unpatched and could let attackers read or send email from vulnerable Exchange mailboxes.
+Initial mainline Linux support patches for Samsung’s 2018 Galaxy A6 (Exynos 7870) report working display, touch, storage, buttons, vibration, Bluetooth, Wi-Fi, and USB device mode; the SD card slot was described but not tested.
 
-[Read article →](<https://it.slashdot.org/story/26/12/10/2039218/microsoft-patches-1300-flaws-warns-of-exchange-zero-day>)
+[Read article →](<https://joho-todai.com/en/galaxy-a6-linux-kernel-wifi-60x-speed/>)
+
+---
+
+### 4. [Cloudflare Releases Clef 2, a Decision Model That Can Evaluate Up to 32 Images at Once](<https://joho-todai.com/en/cloudflare-clef-2-32-images-batch-analysis/>)
+
+**Joho no Todai** · Release · Dec 12, 2026
+
+Cloudflare’s Clef 2 can evaluate up to 32 images alongside text and JSON, with a 65,536-token context limit and 16 MiB total decoded image limit; image data must be included directly, and the Workers AI API does not accept video or audio.
+
+[Read article →](<https://joho-todai.com/en/cloudflare-clef-2-32-images-batch-analysis/>)
+
+---
+
+### 5. [Comparing Catalog-Inclusive Commerce Platforms With Conventional Store Builders](<https://hackernoon.com/comparing-catalog-inclusive-commerce-platforms-with-conventional-store-builders?source=rss>)
+
+**HackerNoon** · Article · Dec 12, 2026
+
+Digital commerce platforms differ in whether they provide only store software or also a catalog and product-related services, changing sellers’ setup work, rights, costs and control.
+
+[Read article →](<https://hackernoon.com/comparing-catalog-inclusive-commerce-platforms-with-conventional-store-builders?source=rss>)
 
 
 ---
 
-Updated 2026-12-11 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-12 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
