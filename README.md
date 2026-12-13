@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [MS-DOS Emulator Geardox 0.0.8 Improves How It Handles Failed Saves](<https://joho-todai.com/en/geardox-0-0-8-save-failure-improvements/>)
+### 1. [Windows Solitaire Sells Ads and a Subscription to Remove Them](<https://joho-todai.com/en/windows-solitaire-ads-paid-subscription/>)
 
-**Joho no Todai** · Release · Dec 12, 2026
+**Joho no Todai** · Opinion · Dec 13, 2026
 
-Geardox 0.0.8 improves Gravis UltraSound and EGA emulation and fixes a Windows bug when overwriting saves by closing the source file during writeback.
+Microsoft offers Solitaire free with ads and sells advertisers placements in its menus, alongside a Premium subscription for ad-free play and other benefits.
 
-[Read article →](<https://joho-todai.com/en/geardox-0-0-8-save-failure-improvements/>)
-
----
-
-### 2. [Western Digital's TrackFlex unlocks 25% more HDD storage by switching between CMR and SMR recording](<https://www.techspot.com/news/114934-western-digital-trackflex-tech-unlocks-25-more-hdd.html>)
-
-**TechSpot** · News · Dec 12, 2026
-
-Western Digital’s TrackFlex lets supported HDDs switch between UltraSMR and CMR, aiming to make higher-capacity SMR easier for data centers to adopt.
-
-[Read article →](<https://www.techspot.com/news/114934-western-digital-trackflex-tech-unlocks-25-more-hdd.html>)
+[Read article →](<https://joho-todai.com/en/windows-solitaire-ads-paid-subscription/>)
 
 ---
 
-### 3. [Mainline Linux Support Proposed for the 2018 Galaxy A6, With a Wi-Fi Patch Showing 60x Faster Uploads](<https://joho-todai.com/en/galaxy-a6-linux-kernel-wifi-60x-speed/>)
+### 2. [Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached](<https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/>)
 
-**Joho no Todai** · News · Dec 12, 2026
+**Help Net Security** · News · Dec 13, 2026
 
-Initial mainline Linux support patches for Samsung’s 2018 Galaxy A6 (Exynos 7870) report working display, touch, storage, buttons, vibration, Bluetooth, Wi-Fi, and USB device mode; the SD card slot was described but not tested.
+The roundup reports a fresh exploited IIS flaw, CVE-2026-105519, for which Microsoft issued an emergency out-of-band patch.
 
-[Read article →](<https://joho-todai.com/en/galaxy-a6-linux-kernel-wifi-60x-speed/>)
-
----
-
-### 4. [Cloudflare Releases Clef 2, a Decision Model That Can Evaluate Up to 32 Images at Once](<https://joho-todai.com/en/cloudflare-clef-2-32-images-batch-analysis/>)
-
-**Joho no Todai** · Release · Dec 12, 2026
-
-Cloudflare’s Clef 2 can evaluate up to 32 images alongside text and JSON, with a 65,536-token context limit and 16 MiB total decoded image limit; image data must be included directly, and the Workers AI API does not accept video or audio.
-
-[Read article →](<https://joho-todai.com/en/cloudflare-clef-2-32-images-batch-analysis/>)
+[Read article →](<https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/>)
 
 ---
 
-### 5. [Comparing Catalog-Inclusive Commerce Platforms With Conventional Store Builders](<https://hackernoon.com/comparing-catalog-inclusive-commerce-platforms-with-conventional-store-builders?source=rss>)
+### 3. [Linux Patch Would Restore the Charge Limit After Hibernation on the ASUS Vivobook 15 M1502YA](<https://joho-todai.com/en/asus-vivobook-15-m1502ya-linux-charging-limit-fix/>)
 
-**HackerNoon** · Article · Dec 12, 2026
+**Joho no Todai** · Article · Dec 13, 2026
 
-Digital commerce platforms differ in whether they provide only store software or also a catalog and product-related services, changing sellers’ setup work, rights, costs and control.
+A proposed Linux kernel patch resends the ASUS Vivobook 15 M1502YA’s battery charge limit to firmware after hibernation, addressing a mismatch where &#96;charge&#95;control&#95;end&#95;threshold&#96; still showed the saved value even as the battery charged past it.
 
-[Read article →](<https://hackernoon.com/comparing-catalog-inclusive-commerce-platforms-with-conventional-store-builders?source=rss>)
+[Read article →](<https://joho-todai.com/en/asus-vivobook-15-m1502ya-linux-charging-limit-fix/>)
+
+---
+
+### 4. [Stirling PDF v3.6.0 Brings Accessibility Checks and Tag Editing Together](<https://joho-todai.com/en/stirling-pdf-v3-6-0-tag-inspection-correction/>)
+
+**Joho no Todai** · Article · Dec 13, 2026
+
+Stirling PDF v3.6.0 adds tag editing in the viewer alongside PDF/UA checks, letting users jump to issues, tag selected text, add image descriptions, and fix supported problems without searching a separate report.
+
+[Read article →](<https://joho-todai.com/en/stirling-pdf-v3-6-0-tag-inspection-correction/>)
+
+---
+
+### 5. [How I Built a Browser Log Viewer That Treats Every Log as Untrusted Input](<https://hackernoon.com/how-i-built-a-browser-log-viewer-that-treats-every-log-as-untrusted-input?source=rss>)
+
+**HackerNoon** · Article · Dec 13, 2026
+
+Logbeam keeps browser-based log analysis responsive and reduces accidental disclosure by treating logs and searches as untrusted input. It rejects regexes with nested quantifiers and runs other searches in a Web Worker terminated after two seconds.
+
+[Read article →](<https://hackernoon.com/how-i-built-a-browser-log-viewer-that-treats-every-log-as-untrusted-input?source=rss>)
 
 
 ---
 
-Updated 2026-12-12 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-13 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
