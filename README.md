@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Windows Solitaire Sells Ads and a Subscription to Remove Them](<https://joho-todai.com/en/windows-solitaire-ads-paid-subscription/>)
+### 1. [NTT West to Test One Operator Remotely Managing Two Autonomous Electric Buses](<https://joho-todai.com/en/ntt-west-autonomous-ev-bus-remote-management/>)
 
-**Joho no Todai** · Opinion · Dec 13, 2026
+**Joho no Todai** · News · Dec 14, 2026
 
-Microsoft offers Solitaire free with ads and sells advertisers placements in its menus, alongside a Premium subscription for ad-free play and other benefits.
+NTT West will test whether one operator can remotely monitor and intervene with two autonomous electric buses at a closed site in Saito, Miyazaki Prefecture, from December 14–18, 2026.
 
-[Read article →](<https://joho-todai.com/en/windows-solitaire-ads-paid-subscription/>)
-
----
-
-### 2. [Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached](<https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/>)
-
-**Help Net Security** · News · Dec 13, 2026
-
-The roundup reports a fresh exploited IIS flaw, CVE-2026-105519, for which Microsoft issued an emergency out-of-band patch.
-
-[Read article →](<https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/>)
+[Read article →](<https://joho-todai.com/en/ntt-west-autonomous-ev-bus-remote-management/>)
 
 ---
 
-### 3. [Linux Patch Would Restore the Charge Limit After Hibernation on the ASUS Vivobook 15 M1502YA](<https://joho-todai.com/en/asus-vivobook-15-m1502ya-linux-charging-limit-fix/>)
+### 2. [Deloitte discloses data breach affecting employee payroll info](<https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/>)
 
-**Joho no Todai** · Article · Dec 13, 2026
+**BleepingComputer** · News · Dec 14, 2026
 
-A proposed Linux kernel patch resends the ASUS Vivobook 15 M1502YA’s battery charge limit to firmware after hibernation, addressing a mismatch where &#96;charge&#95;control&#95;end&#95;threshold&#96; still showed the saved value even as the battery charged past it.
+Deloitte says an unauthorized party accessed certain U.S. employee payroll records on September 21, 2026. Exposed data may include names, Social Security numbers, birth dates, bank or financial account details, corporate card numbers without expiration dates or security codes, and compensation information.
 
-[Read article →](<https://joho-todai.com/en/asus-vivobook-15-m1502ya-linux-charging-limit-fix/>)
-
----
-
-### 4. [Stirling PDF v3.6.0 Brings Accessibility Checks and Tag Editing Together](<https://joho-todai.com/en/stirling-pdf-v3-6-0-tag-inspection-correction/>)
-
-**Joho no Todai** · Article · Dec 13, 2026
-
-Stirling PDF v3.6.0 adds tag editing in the viewer alongside PDF/UA checks, letting users jump to issues, tag selected text, add image descriptions, and fix supported problems without searching a separate report.
-
-[Read article →](<https://joho-todai.com/en/stirling-pdf-v3-6-0-tag-inspection-correction/>)
+[Read article →](<https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/>)
 
 ---
 
-### 5. [How I Built a Browser Log Viewer That Treats Every Log as Untrusted Input](<https://hackernoon.com/how-i-built-a-browser-log-viewer-that-treats-every-log-as-untrusted-input?source=rss>)
+### 3. [42.6% of 472 Surveyed Job Seekers in Their 20s Regularly Worry AI Will Take Their Jobs](<https://joho-todai.com/en/twenties-job-seekers-472-people-42-6-percent-ai-job-anxiety/>)
 
-**HackerNoon** · Article · Dec 13, 2026
+**Joho no Todai** · News · Dec 14, 2026
 
-Logbeam keeps browser-based log analysis responsive and reduces accidental disclosure by treating logs and searches as untrusted input. It rejects regexes with nested quantifiers and runs other searches in a Web Worker terminated after two seconds.
+UZUZ surveyed 472 people in their 20s seeking work after graduation or considering an early-career move; 201 (42.6%) regularly worried AI would take their jobs. Among those concerned, 59.2% cited office and clerical work and 21.9% cited IT engineering and programming.
 
-[Read article →](<https://hackernoon.com/how-i-built-a-browser-log-viewer-that-treats-every-log-as-untrusted-input?source=rss>)
+[Read article →](<https://joho-todai.com/en/twenties-job-seekers-472-people-42-6-percent-ai-job-anxiety/>)
+
+---
+
+### 4. [Meta users around world report problems accessing Instagram, Facebook and WhatsApp](<https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia>)
+
+**The Guardian | Technology** · News · Dec 14, 2026
+
+Tens of thousands of users reported problems accessing Facebook, Instagram and WhatsApp across multiple countries. Instagram and Facebook users had trouble posting and viewing timelines; Messenger and WhatsApp users reported messaging and voice-call issues. Downdetector showed reports peaking around 6am GMT and then easing.
+
+[Read article →](<https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia>)
+
+---
+
+### 5. [Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops](<https://www.infoq.com/articles/engineering-trust-ai-modernization/>)
+
+**InfoQ** · Article · Dec 14, 2026
+
+The article argues that trustworthy AI-led modernization depends on evidence, explicit architectural direction, and deterministic controls. In repository analysis, require each finding to cite observable code evidence or be marked unknown; structured reporting categories plus an “other observations” section balance consistency with flexibility.
+
+[Read article →](<https://www.infoq.com/articles/engineering-trust-ai-modernization/>)
 
 
 ---
 
-Updated 2026-12-13 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-14 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
