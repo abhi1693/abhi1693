@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [NTT West to Test One Operator Remotely Managing Two Autonomous Electric Buses](<https://joho-todai.com/en/ntt-west-autonomous-ev-bus-remote-management/>)
+### 1. [How much are you paying your agents to relearn your logs?](<https://thenewstack.io/agent-log-template-mining/>)
 
-**Joho no Todai** · News · Dec 14, 2026
+**The New Stack** · Article · Dec 15, 2026
 
-NTT West will test whether one operator can remotely monitor and intervene with two autonomous electric buses at a closed site in Saito, Miyazaki Prefecture, from December 14–18, 2026.
+Agents can spend repeated turns learning log patterns before investigating a question, increasing token use and latency. The article proposes deriving context from logs at ingest: template mining groups variable-filled messages into counted patterns, while a field profiler records basic statistics for structured fields.
 
-[Read article →](<https://joho-todai.com/en/ntt-west-autonomous-ev-bus-remote-management/>)
-
----
-
-### 2. [Deloitte discloses data breach affecting employee payroll info](<https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/>)
-
-**BleepingComputer** · News · Dec 14, 2026
-
-Deloitte says an unauthorized party accessed certain U.S. employee payroll records on September 21, 2026. Exposed data may include names, Social Security numbers, birth dates, bank or financial account details, corporate card numbers without expiration dates or security codes, and compensation information.
-
-[Read article →](<https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/>)
+[Read article →](<https://thenewstack.io/agent-log-template-mining/>)
 
 ---
 
-### 3. [42.6% of 472 Surveyed Job Seekers in Their 20s Regularly Worry AI Will Take Their Jobs](<https://joho-todai.com/en/twenties-job-seekers-472-people-42-6-percent-ai-job-anxiety/>)
+### 2. [Fewer bugs per change, more incidents: the math of agentic development](<https://thenewstack.io/agentic-development-incident-math/>)
 
-**Joho no Todai** · News · Dec 14, 2026
+**The New Stack** · Opinion · Dec 15, 2026
 
-UZUZ surveyed 472 people in their 20s seeking work after graduation or considering an early-career move; 201 (42.6%) regularly worried AI would take their jobs. Among those concerned, 59.2% cited office and clerical work and 21.9% cited IT engineering and programming.
+Incident.io reported shipping 3.4 times as many pull requests year over year while incidents per 1,000 pull requests fell 60%; total incidents still rose.
 
-[Read article →](<https://joho-todai.com/en/twenties-job-seekers-472-people-42-6-percent-ai-job-anxiety/>)
-
----
-
-### 4. [Meta users around world report problems accessing Instagram, Facebook and WhatsApp](<https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia>)
-
-**The Guardian | Technology** · News · Dec 14, 2026
-
-Tens of thousands of users reported problems accessing Facebook, Instagram and WhatsApp across multiple countries. Instagram and Facebook users had trouble posting and viewing timelines; Messenger and WhatsApp users reported messaging and voice-call issues. Downdetector showed reports peaking around 6am GMT and then easing.
-
-[Read article →](<https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia>)
+[Read article →](<https://thenewstack.io/agentic-development-incident-math/>)
 
 ---
 
-### 5. [Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops](<https://www.infoq.com/articles/engineering-trust-ai-modernization/>)
+### 3. [Farewell Christopher Curry, Who Planted The Acorn](<https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/>)
 
-**InfoQ** · Article · Dec 14, 2026
+**Hackaday** · Article · Dec 15, 2026
 
-The article argues that trustworthy AI-led modernization depends on evidence, explicit architectural direction, and deterministic controls. In repository analysis, require each finding to cite observable code evidence or be marked unknown; structured reporting categories plus an “other observations” section balance consistency with flexibility.
+Christopher Curry helped shape Acorn Computers, whose BBC Micro became a fixture in British schools and helped educate a generation of engineers. After working at Sinclair Radionics, he co-founded Cambridge Processor Unit with Hermann Hauser in 1978; it became Acorn.
 
-[Read article →](<https://www.infoq.com/articles/engineering-trust-ai-modernization/>)
+[Read article →](<https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/>)
+
+---
+
+### 4. [AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist](<https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/>)
+
+**SiliconANGLE** · News · Dec 15, 2026
+
+Aesona raised $6.2 million in seed funding to develop AI models tailored to individual users, arguing that generalized assistants can narrow human differences in thought and judgment.
+
+[Read article →](<https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/>)
+
+---
+
+### 5. [Nouveau Patches Aim To Avoid Unnecessarily Waking NVIDIA Laptop GPUs So Often](<https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake>)
+
+**Phoronix** · News · Dec 15, 2026
+
+Nouveau patches aim to let software probe Vulkan devices without waking a sleeping secondary NVIDIA GPU.
+
+[Read article →](<https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake>)
 
 
 ---
 
-Updated 2026-12-14 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-15 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
