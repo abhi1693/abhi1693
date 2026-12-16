@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [How much are you paying your agents to relearn your logs?](<https://thenewstack.io/agent-log-template-mining/>)
+### 1. [Visual Studio Code 1.152 (Insiders)](<https://code.visualstudio.com/updates/v1_152>)
 
-**The New Stack** · Article · Dec 15, 2026
+**Visual Studio Code** · Release
 
-Agents can spend repeated turns learning log patterns before investigating a question, increasing token use and latency. The article proposes deriving context from logs at ingest: template mining groups variable-filled messages into counted patterns, while a field profiler records basic statistics for structured fields.
+VS Code 1.152 Insiders extends the default Dev Container idle timeout to 15 minutes, shows idle-stopped containers as stopped, and restarts them when you interact.
 
-[Read article →](<https://thenewstack.io/agent-log-template-mining/>)
-
----
-
-### 2. [Fewer bugs per change, more incidents: the math of agentic development](<https://thenewstack.io/agentic-development-incident-math/>)
-
-**The New Stack** · Opinion · Dec 15, 2026
-
-Incident.io reported shipping 3.4 times as many pull requests year over year while incidents per 1,000 pull requests fell 60%; total incidents still rose.
-
-[Read article →](<https://thenewstack.io/agentic-development-incident-math/>)
+[Read article →](<https://code.visualstudio.com/updates/v1_152>)
 
 ---
 
-### 3. [Farewell Christopher Curry, Who Planted The Acorn](<https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/>)
+### 2. [Some Ryzen PCs Fail to Wake From Sleep After Windows 11 Update KB5135566](<https://joho-todai.com/en/windows-11-kb5135566-ryzen-sleep-issue/>)
 
-**Hackaday** · Article · Dec 15, 2026
+**Joho no Todai** · News · Dec 16, 2026
 
-Christopher Curry helped shape Acorn Computers, whose BBC Micro became a fixture in British schools and helped educate a generation of engineers. After working at Sinclair Radionics, he co-founded Cambridge Processor Unit with Hermann Hauser in 1978; it became Acorn.
+Some reports describe Ryzen laptops failing around sleep after Windows 11 update KB5135566, including hangs before the PC reaches its low-power state.
 
-[Read article →](<https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/>)
-
----
-
-### 4. [AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist](<https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/>)
-
-**SiliconANGLE** · News · Dec 15, 2026
-
-Aesona raised $6.2 million in seed funding to develop AI models tailored to individual users, arguing that generalized assistants can narrow human differences in thought and judgment.
-
-[Read article →](<https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/>)
+[Read article →](<https://joho-todai.com/en/windows-11-kb5135566-ryzen-sleep-issue/>)
 
 ---
 
-### 5. [Nouveau Patches Aim To Avoid Unnecessarily Waking NVIDIA Laptop GPUs So Often](<https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake>)
+### 3. [Allstate blames AI-driven cyberattacks for widespread system outages](<https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/>)
 
-**Phoronix** · News · Dec 15, 2026
+**Help Net Security** · News · Dec 16, 2026
 
-Nouveau patches aim to let software probe Vulkan devices without waking a sleeping secondary NVIDIA GPU.
+Allstate said suspicious activity began November 18, 2026, and that it believes AI-driven cyberattacks caused system disruptions. It activated incident response, hired outside forensic experts, took applications offline and restricted access to some systems, temporarily affecting customer service, agent support and new sales.
 
-[Read article →](<https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake>)
+[Read article →](<https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/>)
+
+---
+
+### 4. [CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day](<https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/>)
+
+**SecurityWeek** · News · Dec 16, 2026
+
+CVE-2026-142119 is a critical OnlyOffice flaw exploited before a fix existed. On Linux deployments running on Mono, insufficient validation of ViewState data could let remote, unauthenticated attackers execute commands with the OnlyOffice service account’s privileges.
+
+[Read article →](<https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/>)
+
+---
+
+### 5. [ESET Finds a Self-Spreading Worm Exploiting NemesIIS, With Japan Among 34 Priority Targets](<https://joho-todai.com/en/nemesiis-self-replicating-worm-eset-34-countries/>)
+
+**Joho no Todai** · News · Dec 16, 2026
+
+ESET identified NemesIIS Autohunt, a self-spreading worm that searches internet-facing IIS servers using affected ASP.NET functionality on .NET Framework and automates attempted compromise. Its targeting configuration selects from a 34-country-and-region priority list about 70% of the time, including Japan; this does not indicate infection rates.
+
+[Read article →](<https://joho-todai.com/en/nemesiis-self-replicating-worm-eset-34-countries/>)
 
 
 ---
 
-Updated 2026-12-15 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-16 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
