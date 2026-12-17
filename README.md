@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Visual Studio Code 1.152 (Insiders)](<https://code.visualstudio.com/updates/v1_152>)
+### 1. [Cutting Power To Data Centers May Be Only Way To Prevent Rolling Outages In Summer](<https://hardware.slashdot.org/story/26/12/16/2339231/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer>)
 
-**Visual Studio Code** · Release
+**Slashdot** · News
 
-VS Code 1.152 Insiders extends the default Dev Container idle timeout to 15 minutes, shows idle-stopped containers as stopped, and restarts them when you interact.
+PJM says it may need to cut power to data centers during extreme summer demand to avoid rotating outages for residential customers in parts of Maryland, northern Virginia and Washington, D.C.
 
-[Read article →](<https://code.visualstudio.com/updates/v1_152>)
-
----
-
-### 2. [Some Ryzen PCs Fail to Wake From Sleep After Windows 11 Update KB5135566](<https://joho-todai.com/en/windows-11-kb5135566-ryzen-sleep-issue/>)
-
-**Joho no Todai** · News · Dec 16, 2026
-
-Some reports describe Ryzen laptops failing around sleep after Windows 11 update KB5135566, including hangs before the PC reaches its low-power state.
-
-[Read article →](<https://joho-todai.com/en/windows-11-kb5135566-ryzen-sleep-issue/>)
+[Read article →](<https://hardware.slashdot.org/story/26/12/16/2339231/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer>)
 
 ---
 
-### 3. [Allstate blames AI-driven cyberattacks for widespread system outages](<https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/>)
+### 2. [Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills](<https://www.phoronix.com/news/Linux-7.5-Feature-Preview>)
 
-**Help Net Security** · News · Dec 16, 2026
+**Phoronix** · News · Dec 17, 2026
 
-Allstate said suspicious activity began November 18, 2026, and that it believes AI-driven cyberattacks caused system disruptions. It activated incident response, hired outside forensic experts, took applications offline and restricted access to some systems, temporarily affecting customer service, agent support and new sales.
+The Linux 7.5 preview lists expected changes across hardware support, networking, security and performance. AMDGPU and AMDKFD are set to receive initial AMD RDNA5/GFX13 enablement, with more code expected in later kernel cycles.
 
-[Read article →](<https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/>)
-
----
-
-### 4. [CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day](<https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/>)
-
-**SecurityWeek** · News · Dec 16, 2026
-
-CVE-2026-142119 is a critical OnlyOffice flaw exploited before a fix existed. On Linux deployments running on Mono, insufficient validation of ViewState data could let remote, unauthenticated attackers execute commands with the OnlyOffice service account’s privileges.
-
-[Read article →](<https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/>)
+[Read article →](<https://www.phoronix.com/news/Linux-7.5-Feature-Preview>)
 
 ---
 
-### 5. [ESET Finds a Self-Spreading Worm Exploiting NemesIIS, With Japan Among 34 Priority Targets](<https://joho-todai.com/en/nemesiis-self-replicating-worm-eset-34-countries/>)
+### 3. [Cyera closes $1B investment to enhance its AI cybersecurity capabilities](<https://siliconangle.com/2026/12/16/cyera-closes-1b-investment-to-enhance-its-ai-cybersecurity-capabilities/>)
 
-**Joho no Todai** · News · Dec 16, 2026
+**SiliconANGLE** · News · Dec 17, 2026
 
-ESET identified NemesIIS Autohunt, a self-spreading worm that searches internet-facing IIS servers using affected ASP.NET functionality on .NET Framework and automates attempted compromise. Its targeting configuration selects from a 34-country-and-region priority list about 70% of the time, including Japan; this does not indicate infection rates.
+Cyera closed a $1 billion Series H led by Cyberstarts and is valued at $20 billion, according to the article. Its platform scans cloud and on-premises environments for sensitive data and insecure access without requiring administrators to install data collection programs.
 
-[Read article →](<https://joho-todai.com/en/nemesiis-self-replicating-worm-eset-34-countries/>)
+[Read article →](<https://siliconangle.com/2026/12/16/cyera-closes-1b-investment-to-enhance-its-ai-cybersecurity-capabilities/>)
+
+---
+
+### 4. [US Justice Department confirms cyberattack amid AI hacking wave](<https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/>)
+
+**BleepingComputer** · News · Dec 17, 2026
+
+The DOJ confirmed that attackers compromised a legacy emergency communications system, took it offline, and are investigating; it reported no significant service disruption.
+
+[Read article →](<https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/>)
+
+---
+
+### 5. [PHP Schedules Security Updates for All Five Supported Branches at 14:00 UTC: Highest Severity Is Critical](<https://joho-todai.com/en/php-critical-security-updates-all-versions/>)
+
+**Joho no Todai** · News · Dec 17, 2026
+
+PHP scheduled security updates for all five supported branches (8.2–8.6) for December 17, 14:00–14:30 UTC, with the highest severity rated CRITICAL. The CRITICAL issues require non-default settings or an unusual setup; the notice gives no such conditions for lower-severity issues.
+
+[Read article →](<https://joho-todai.com/en/php-critical-security-updates-all-versions/>)
 
 
 ---
 
-Updated 2026-12-16 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-17 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
