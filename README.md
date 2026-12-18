@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Cutting Power To Data Centers May Be Only Way To Prevent Rolling Outages In Summer](<https://hardware.slashdot.org/story/26/12/16/2339231/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer>)
+### 1. [An Automated Wildfire Defense System](<https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/>)
 
-**Slashdot** · News
+**Hackaday** · News · Dec 18, 2026
 
-PJM says it may need to cut power to data centers during extreme summer demand to avoid rotating outages for residential customers in parts of Maryland, northern Virginia and Washington, D.C.
+Wildfires are a difficult problem for homeowners in certain areas, particularly in the hotter, drier parts of Australia. Often, it’s desirable to try and defend a home to some degree, …read more
 
-[Read article →](<https://hardware.slashdot.org/story/26/12/16/2339231/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer>)
-
----
-
-### 2. [Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills](<https://www.phoronix.com/news/Linux-7.5-Feature-Preview>)
-
-**Phoronix** · News · Dec 17, 2026
-
-The Linux 7.5 preview lists expected changes across hardware support, networking, security and performance. AMDGPU and AMDKFD are set to receive initial AMD RDNA5/GFX13 enablement, with more code expected in later kernel cycles.
-
-[Read article →](<https://www.phoronix.com/news/Linux-7.5-Feature-Preview>)
+[Read article →](<https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/>)
 
 ---
 
-### 3. [Cyera closes $1B investment to enhance its AI cybersecurity capabilities](<https://siliconangle.com/2026/12/16/cyera-closes-1b-investment-to-enhance-its-ai-cybersecurity-capabilities/>)
+### 2. [Anthropic’s Claude gets dictation support with Quick Write](<https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/>)
 
-**SiliconANGLE** · News · Dec 17, 2026
+**SiliconANGLE** · News · Dec 18, 2026
 
-Cyera closed a $1 billion Series H led by Cyberstarts and is valued at $20 billion, according to the article. Its platform scans cloud and on-premises environments for sensitive data and insecure access without requiring administrators to install data collection programs.
+Anthropic PBC says it’s enhancing its chatbot Claude’s ability to understand spoken commands with the launch of a new Quick Write feature that lets users dictate the prompts they’d normally type.
 
-[Read article →](<https://siliconangle.com/2026/12/16/cyera-closes-1b-investment-to-enhance-its-ai-cybersecurity-capabilities/>)
-
----
-
-### 4. [US Justice Department confirms cyberattack amid AI hacking wave](<https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/>)
-
-**BleepingComputer** · News · Dec 17, 2026
-
-The DOJ confirmed that attackers compromised a legacy emergency communications system, took it offline, and are investigating; it reported no significant service disruption.
-
-[Read article →](<https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/>)
+[Read article →](<https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/>)
 
 ---
 
-### 5. [PHP Schedules Security Updates for All Five Supported Branches at 14:00 UTC: Highest Severity Is Critical](<https://joho-todai.com/en/php-critical-security-updates-all-versions/>)
+### 3. [Lawmakers press Howard Lutnick on failures to prevent Nvidia chip smuggling, calling for his resignation](<https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/>)
 
-**Joho no Todai** · News · Dec 17, 2026
+**SiliconANGLE** · News · Dec 18, 2026
 
-PHP scheduled security updates for all five supported branches (8.2–8.6) for December 17, 14:00–14:30 UTC, with the highest severity rated CRITICAL. The CRITICAL issues require non-default settings or an unusual setup; the notice gives no such conditions for lower-severity issues.
+U.S. Commerce Secretary Howard Lutnick today exchanged fire with lawmakers on Capitol Hill over his department’s handling of the Nvidia Corp. chip-smuggling scandal, facing accusations that officials failed to act on evidence that advanced American artificial intelligence chips were being diverted to China.
 
-[Read article →](<https://joho-todai.com/en/php-critical-security-updates-all-versions/>)
+[Read article →](<https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/>)
+
+---
+
+### 4. [Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code](<https://www.phoronix.com/news/Intel-Xe3-Subgroup-32>)
+
+**Phoronix** · News · Dec 18, 2026
+
+For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance gains for Intel Linux gaming...
+
+[Read article →](<https://www.phoronix.com/news/Intel-Xe3-Subgroup-32>)
+
+---
+
+### 5. [Micron to build US high-bandwidth memory packaging facility for $25B](<https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/>)
+
+**SiliconANGLE** · News · Dec 18, 2026
+
+Micron Technology Inc. today announced plans to build a memory packaging facility in Marcy, New York. The chipmaker expects to spend $25 billion on the project.
+
+[Read article →](<https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/>)
 
 
 ---
 
-Updated 2026-12-17 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-18 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
