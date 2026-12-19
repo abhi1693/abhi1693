@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [An Automated Wildfire Defense System](<https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/>)
+### 1. [Chipmaker Renesas to acquire industrial software provider Aras for $2.25B](<https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/>)
 
-**Hackaday** · News · Dec 18, 2026
+**SiliconANGLE** · News · Dec 19, 2026
 
-Wildfires are a difficult problem for homeowners in certain areas, particularly in the hotter, drier parts of Australia. Often, it’s desirable to try and defend a home to some degree, …read more
+Renesas Electronics Corp. has agreed to acquire Aras Corp., a major provider of industrial software, for $2.25 billion in cash. The companies announced the transaction on Thursday. They expect to close the deal in the first half of 2027.
 
-[Read article →](<https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/>)
-
----
-
-### 2. [Anthropic’s Claude gets dictation support with Quick Write](<https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/>)
-
-**SiliconANGLE** · News · Dec 18, 2026
-
-Anthropic PBC says it’s enhancing its chatbot Claude’s ability to understand spoken commands with the launch of a new Quick Write feature that lets users dictate the prompts they’d normally type.
-
-[Read article →](<https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/>)
+[Read article →](<https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/>)
 
 ---
 
-### 3. [Lawmakers press Howard Lutnick on failures to prevent Nvidia chip smuggling, calling for his resignation](<https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/>)
+### 2. [Meta Releases 30-Billion-Parameter Muse Glimmer 1.5 With a Single-GPU Inference Engine](<https://joho-todai.com/en/meta-muse-glimmer-1-5-30-billion-parameters/>)
 
-**SiliconANGLE** · News · Dec 18, 2026
+**Joho no Todai** · Release · Dec 19, 2026
 
-U.S. Commerce Secretary Howard Lutnick today exchanged fire with lawmakers on Capitol Hill over his department’s handling of the Nvidia Corp. chip-smuggling scandal, facing accusations that officials failed to act on evidence that advanced American artificial intelligence chips were being diverted to China.
+Meta released its local AI model Muse Glimmer 1.5 under Apache 2.0. It improves code editing without increasing the model’s size, and a 4-bit version fits on supported GPUs with 24 GB of memory. Meta also released a dedicated inference engine.
 
-[Read article →](<https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/>)
-
----
-
-### 4. [Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code](<https://www.phoronix.com/news/Intel-Xe3-Subgroup-32>)
-
-**Phoronix** · News · Dec 18, 2026
-
-For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance gains for Intel Linux gaming...
-
-[Read article →](<https://www.phoronix.com/news/Intel-Xe3-Subgroup-32>)
+[Read article →](<https://joho-todai.com/en/meta-muse-glimmer-1-5-30-billion-parameters/>)
 
 ---
 
-### 5. [Micron to build US high-bandwidth memory packaging facility for $25B](<https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/>)
+### 3. [KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement](<https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU>)
 
-**SiliconANGLE** · News · Dec 18, 2026
+**Phoronix** · News · Dec 19, 2026
 
-Micron Technology Inc. today announced plans to build a memory packaging facility in Marcy, New York. The chipmaker expects to spend $25 billion on the project.
+Among other nice year-end improvements now merged for KDE Plasma 6.9 is a nice multi-GPU improvement for the KWin compositor...
 
-[Read article →](<https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/>)
+[Read article →](<https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU>)
+
+---
+
+### 4. [Unofficial Workaround for GeForce RTX Laptop GPUs Stuck at 210 MHz Adds Linux Support](<https://joho-todai.com/en/geforce-rtx-laptop-gpu-210mhz-issue-linux-workaround/>)
+
+**Joho no Todai** · News · Dec 19, 2026
+
+Version 3.1.0 of an unofficial tool for GPUs that stay at 210 MHz under load adds Linux support. It targets cases accompanied by implausible power readings and was tested on a laptop with a GeForce RTX 3060 Laptop GPU.
+
+[Read article →](<https://joho-todai.com/en/geforce-rtx-laptop-gpu-210mhz-issue-linux-workaround/>)
+
+---
+
+### 5. [libjpeg-turbo Freezes New Features Until at Least 2028 as AI Drives a Tenfold Rise in Bug Reports](<https://joho-todai.com/en/libjpeg-turbo-ai-bug-reports-10x-freeze-features-2028/>)
+
+**Joho no Todai** · News · Dec 19, 2026
+
+The open-source JPEG compression and decompression library libjpeg-turbo is freezing feature development until at least 2028. As AI accelerated bug discovery, the maintainer worked 300 hours beyond what project funding could cover over six months.
+
+[Read article →](<https://joho-todai.com/en/libjpeg-turbo-ai-bug-reports-10x-freeze-features-2028/>)
 
 
 ---
 
-Updated 2026-12-18 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-19 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
