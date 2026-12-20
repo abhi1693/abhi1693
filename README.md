@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Chipmaker Renesas to acquire industrial software provider Aras for $2.25B](<https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/>)
+### 1. [CVE-2026-155966 - DrayTek Vigor2960 mainfunction.cgi set&#95;ap&#95;map&#95;config os command injection](<https://cvefeed.io/vuln/detail/CVE-2026-155966>)
 
-**SiliconANGLE** · News · Dec 19, 2026
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 20, 2026
 
-Renesas Electronics Corp. has agreed to acquire Aras Corp., a major provider of industrial software, for $2.25 billion in cash. The companies announced the transaction on Thursday. They expect to close the deal in the first half of 2027.
+CVE ID :CVE-2026-155966 Published : Dec. 20, 2026, 1:45 a.m. | 1 hour, 18 minutes ago Description :A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function set&#95;ap&#95;map&#95;config of the file mainfunction.cgi.
 
-[Read article →](<https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/>)
-
----
-
-### 2. [Meta Releases 30-Billion-Parameter Muse Glimmer 1.5 With a Single-GPU Inference Engine](<https://joho-todai.com/en/meta-muse-glimmer-1-5-30-billion-parameters/>)
-
-**Joho no Todai** · Release · Dec 19, 2026
-
-Meta released its local AI model Muse Glimmer 1.5 under Apache 2.0. It improves code editing without increasing the model’s size, and a 4-bit version fits on supported GPUs with 24 GB of memory. Meta also released a dedicated inference engine.
-
-[Read article →](<https://joho-todai.com/en/meta-muse-glimmer-1-5-30-billion-parameters/>)
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-155966>)
 
 ---
 
-### 3. [KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement](<https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU>)
+### 2. [Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years](<https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check>)
 
-**Phoronix** · News · Dec 19, 2026
+**Phoronix** · News · Dec 20, 2026
 
-Among other nice year-end improvements now merged for KDE Plasma 6.9 is a nice multi-GPU improvement for the KWin compositor...
+The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very limited to impractical...
 
-[Read article →](<https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU>)
-
----
-
-### 4. [Unofficial Workaround for GeForce RTX Laptop GPUs Stuck at 210 MHz Adds Linux Support](<https://joho-todai.com/en/geforce-rtx-laptop-gpu-210mhz-issue-linux-workaround/>)
-
-**Joho no Todai** · News · Dec 19, 2026
-
-Version 3.1.0 of an unofficial tool for GPUs that stay at 210 MHz under load adds Linux support. It targets cases accompanied by implausible power readings and was tested on a laptop with a GeForce RTX 3060 Laptop GPU.
-
-[Read article →](<https://joho-todai.com/en/geforce-rtx-laptop-gpu-210mhz-issue-linux-workaround/>)
+[Read article →](<https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check>)
 
 ---
 
-### 5. [libjpeg-turbo Freezes New Features Until at Least 2028 as AI Drives a Tenfold Rise in Bug Reports](<https://joho-todai.com/en/libjpeg-turbo-ai-bug-reports-10x-freeze-features-2028/>)
+### 3. [Microsoft Is Retiring Online Video Insertion in Perpetual-License Office 2016](<https://joho-todai.com/en/microsoft-office-2016-online-video-insertion-removal/>)
 
-**Joho no Todai** · News · Dec 19, 2026
+**Joho no Todai** · News · Dec 20, 2026
 
-The open-source JPEG compression and decompression library libjpeg-turbo is freezing feature development until at least 2028. As AI accelerated bug discovery, the maintainer worked 300 hours beyond what project funding could cover over six months.
+Microsoft is phasing out the online video insertion service in Word and PowerPoint 2016. Users will lose the ability to insert videos through YouTube search or embed codes in the legacy dialog. The global phaseout is expected to finish by late December.
 
-[Read article →](<https://joho-todai.com/en/libjpeg-turbo-ai-bug-reports-10x-freeze-features-2028/>)
+[Read article →](<https://joho-todai.com/en/microsoft-office-2016-online-video-insertion-removal/>)
+
+---
+
+### 4. [AMD’s Venice SoC: Navigating the Data Canals](<https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data>)
+
+**Chips and Cheese** · Article · Dec 20, 2026
+
+Hello you fine Internet folks,
+
+[Read article →](<https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data>)
+
+---
+
+### 5. [A Private, Self-Hosted 5G Network On Consumer Hardware](<https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/>)
+
+**Hackaday** · News · Dec 20, 2026
+
+Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by …read more
+
+[Read article →](<https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/>)
 
 
 ---
 
-Updated 2026-12-19 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-20 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
