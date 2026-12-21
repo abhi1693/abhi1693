@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [CVE-2026-155966 - DrayTek Vigor2960 mainfunction.cgi set&#95;ap&#95;map&#95;config os command injection](<https://cvefeed.io/vuln/detail/CVE-2026-155966>)
+### 1. [Timothée Chalamet Calls for AI Safeguards at the End of Saturday Night Live](<https://joho-todai.com/en/timothee-chalamet-ai-safety-final-appearance/>)
 
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 20, 2026
+**Joho no Todai** · News · Dec 21, 2026
 
-CVE ID :CVE-2026-155966 Published : Dec. 20, 2026, 1:45 a.m. | 1 hour, 18 minutes ago Description :A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function set&#95;ap&#95;map&#95;config of the file mainfunction.cgi.
+Actor Timothée Chalamet used the end of a U.S. comedy show to call for AI safeguards. He said AI was outside his expertise and appealed to people who could act. Senate Democrat Chuck Schumer said it would be a priority in the new Congress.
 
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-155966>)
-
----
-
-### 2. [Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years](<https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check>)
-
-**Phoronix** · News · Dec 20, 2026
-
-The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the modern world is very limited to impractical...
-
-[Read article →](<https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check>)
+[Read article →](<https://joho-todai.com/en/timothee-chalamet-ai-safety-final-appearance/>)
 
 ---
 
-### 3. [Microsoft Is Retiring Online Video Insertion in Perpetual-License Office 2016](<https://joho-todai.com/en/microsoft-office-2016-online-video-insertion-removal/>)
+### 2. [Linux 7.4 Released With High-Speed HDMI 2.1 Enabled by Default on Radeon](<https://joho-todai.com/en/linux-7-4-radeon-hdmi-2-1-support/>)
 
-**Joho no Todai** · News · Dec 20, 2026
+**Joho no Todai** · Article · Dec 21, 2026
 
-Microsoft is phasing out the online video insertion service in Word and PowerPoint 2016. Users will lose the ability to insert videos through YouTube search or embed codes in the legacy dialog. The global phaseout is expected to finish by late December.
+Linux 7.4 was released on December 20 (UTC). When connecting a compatible Radeon card to a TV over HDMI for gaming at 4K and 120 Hz, users no longer need to enable the high-speed FRL mode manually.
 
-[Read article →](<https://joho-todai.com/en/microsoft-office-2016-online-video-insertion-removal/>)
-
----
-
-### 4. [AMD’s Venice SoC: Navigating the Data Canals](<https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data>)
-
-**Chips and Cheese** · Article · Dec 20, 2026
-
-Hello you fine Internet folks,
-
-[Read article →](<https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data>)
+[Read article →](<https://joho-todai.com/en/linux-7-4-radeon-hdmi-2-1-support/>)
 
 ---
 
-### 5. [A Private, Self-Hosted 5G Network On Consumer Hardware](<https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/>)
+### 3. [ASUS Laptop Boots Without a BitLocker Recovery Key After GPT-6.3 Astra Helps Restore Secure Boot](<https://joho-todai.com/en/bitlocker-recovery-gpt-6-3-astra-secure-boot-restore/>)
 
-**Hackaday** · News · Dec 20, 2026
+**Joho no Todai** · News · Dec 21, 2026
 
-Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by …read more
+An ASUS laptop that stopped at the BitLocker recovery screen after a BIOS reset booted again. GPT-6.3 Astra traced years of Windows updates and reconstructed a list of 497 revoked signatures.
 
-[Read article →](<https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/>)
+[Read article →](<https://joho-todai.com/en/bitlocker-recovery-gpt-6-3-astra-secure-boot-restore/>)
+
+---
+
+### 4. [GNU Linux-Libre 7.4 Released, "Free The Firmware" Call To Reverse Engineer More Firmware](<https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu>)
+
+**Phoronix** · News · Dec 21, 2026
+
+Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other blob-like data in the C code, and stripping out the ability to load non-free kernel modules.
+
+[Read article →](<https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu>)
+
+---
+
+### 5. [.NET 11’s x86 and x64 Builds Require x86-64-v2, Including SSE4.2](<https://joho-todai.com/en/dotnet-11-x86-x64-requires-sse4-2/>)
+
+**Joho no Todai** · Article · Dec 21, 2026
+
+Microsoft raised the CPU requirements for the x86 and x64 versions of .NET 11. On a PC without features such as SSE4.2 or POPCNT, an app can stop launching when an update switches its bundled runtime to .NET 11.
+
+[Read article →](<https://joho-todai.com/en/dotnet-11-x86-x64-requires-sse4-2/>)
 
 
 ---
 
-Updated 2026-12-20 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-21 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
