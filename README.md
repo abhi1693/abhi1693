@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Timothée Chalamet Calls for AI Safeguards at the End of Saturday Night Live](<https://joho-todai.com/en/timothee-chalamet-ai-safety-final-appearance/>)
+### 1. [A Google team admitted AI answers are cutting clicks to websites, then deleted the post](<https://www.techspot.com/news/115051-google-team-admitted-ai-answers-cutting-clicks-websites.html>)
 
-**Joho no Todai** · News · Dec 21, 2026
+**TechSpot** · News · Dec 22, 2026
 
-Actor Timothée Chalamet used the end of a U.S. comedy show to call for AI safeguards. He said AI was outside his expertise and appealed to people who could act. Senate Democrat Chuck Schumer said it would be a priority in the new Congress.
+The post went up on the Google Cloud blog on December 15, and it was mostly a sales pitch for getting websites ready for AI crawlers with Google's own tools. Read Entire Article
 
-[Read article →](<https://joho-todai.com/en/timothee-chalamet-ai-safety-final-appearance/>)
-
----
-
-### 2. [Linux 7.4 Released With High-Speed HDMI 2.1 Enabled by Default on Radeon](<https://joho-todai.com/en/linux-7-4-radeon-hdmi-2-1-support/>)
-
-**Joho no Todai** · Article · Dec 21, 2026
-
-Linux 7.4 was released on December 20 (UTC). When connecting a compatible Radeon card to a TV over HDMI for gaming at 4K and 120 Hz, users no longer need to enable the high-speed FRL mode manually.
-
-[Read article →](<https://joho-todai.com/en/linux-7-4-radeon-hdmi-2-1-support/>)
+[Read article →](<https://www.techspot.com/news/115051-google-team-admitted-ai-answers-cutting-clicks-websites.html>)
 
 ---
 
-### 3. [ASUS Laptop Boots Without a BitLocker Recovery Key After GPT-6.3 Astra Helps Restore Secure Boot](<https://joho-todai.com/en/bitlocker-recovery-gpt-6-3-astra-secure-boot-restore/>)
+### 2. [CVE-2026-157032 - OpenSign before 3.3.1 Account Takeover via Brute-Forceable OTP in AuthLoginAsMail](<https://cvefeed.io/vuln/detail/CVE-2026-157032>)
 
-**Joho no Todai** · News · Dec 21, 2026
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 22, 2026
 
-An ASUS laptop that stopped at the BitLocker recovery screen after a BIOS reset booted again. GPT-6.3 Astra traced years of Windows updates and reconstructed a list of 497 revoked signatures.
+CVE ID :CVE-2026-157032 Published : Dec. 22, 2026, 3:18 a.m. | 57 minutes ago Description :OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens.
 
-[Read article →](<https://joho-todai.com/en/bitlocker-recovery-gpt-6-3-astra-secure-boot-restore/>)
-
----
-
-### 4. [GNU Linux-Libre 7.4 Released, "Free The Firmware" Call To Reverse Engineer More Firmware](<https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu>)
-
-**Phoronix** · News · Dec 21, 2026
-
-Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other blob-like data in the C code, and stripping out the ability to load non-free kernel modules.
-
-[Read article →](<https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu>)
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-157032>)
 
 ---
 
-### 5. [.NET 11’s x86 and x64 Builds Require x86-64-v2, Including SSE4.2](<https://joho-todai.com/en/dotnet-11-x86-x64-requires-sse4-2/>)
+### 3. [Windows 11 Boots Natively on Modified PS5 Consoles as PSWloader Adds AMD GPU Support](<https://joho-todai.com/en/modified-ps5-windows-11-native-boot-pswloader-amd-gpu/>)
 
-**Joho no Todai** · Article · Dec 21, 2026
+**Joho no Todai** · News · Dec 22, 2026
 
-Microsoft raised the CPU requirements for the x86 and x64 versions of .NET 11. On a PC without features such as SSE4.2 or POPCNT, an app can stop launching when an update switches its bundled runtime to .NET 11.
+The unofficial PSWloader tool boots Windows 11 on supported modified PS5 consoles without a virtual machine. A development release on December 20 also added transfer of DualSense pairing information from PS5 to Windows.
 
-[Read article →](<https://joho-todai.com/en/dotnet-11-x86-x64-requires-sse4-2/>)
+[Read article →](<https://joho-todai.com/en/modified-ps5-windows-11-native-boot-pswloader-amd-gpu/>)
+
+---
+
+### 4. [Making a Sub-250 Gram Long-Range Flying Wing Drone](<https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/>)
+
+**Hackaday** · Article · Dec 22, 2026
+
+There are many ways to build flying drones, each with its own advantages and limitations. For &#91;Adam Hajek&#93; the goal was to make a light-weight, long-range and ideally very cheap …read more
+
+[Read article →](<https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/>)
+
+---
+
+### 5. [IonQ | Reading Between the Lines: How Quantum Policy Will Be Shaped in 2027](<https://ionq.com/blog/reading-between-the-lines-how-quantum-policy-will-be-shaped-in-2027>)
+
+**IonQ** · Article · Dec 22, 2026
+
+Page 2,071 of the House’s National Defense Authorization Act (NDAA) text released on December 8 includes a small item on quantum computing.
+
+[Read article →](<https://ionq.com/blog/reading-between-the-lines-how-quantum-policy-will-be-shaped-in-2027>)
 
 
 ---
 
-Updated 2026-12-21 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-22 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
