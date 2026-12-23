@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [A Google team admitted AI answers are cutting clicks to websites, then deleted the post](<https://www.techspot.com/news/115051-google-team-admitted-ai-answers-cutting-clicks-websites.html>)
+### 1. [Xbox Live Restored After About Six and a Half Hours: CTO Apologizes for Cloud Server Synchronization Failure](<https://joho-todai.com/en/xbox-live-outage-6-hour-cloud-sync-issue/>)
 
-**TechSpot** · News · Dec 22, 2026
+**Joho no Todai** · News · Dec 23, 2026
 
-The post went up on the Google Cloud blog on December 15, and it was mostly a sales pitch for getting websites ready for AI crawlers with Google's own tools. Read Entire Article
+An Xbox Live sign-in outage that began early on December 22, Pacific Standard Time, was resolved after about six and a half hours.
 
-[Read article →](<https://www.techspot.com/news/115051-google-team-admitted-ai-answers-cutting-clicks-websites.html>)
-
----
-
-### 2. [CVE-2026-157032 - OpenSign before 3.3.1 Account Takeover via Brute-Forceable OTP in AuthLoginAsMail](<https://cvefeed.io/vuln/detail/CVE-2026-157032>)
-
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 22, 2026
-
-CVE ID :CVE-2026-157032 Published : Dec. 22, 2026, 3:18 a.m. | 57 minutes ago Description :OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens.
-
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-157032>)
+[Read article →](<https://joho-todai.com/en/xbox-live-outage-6-hour-cloud-sync-issue/>)
 
 ---
 
-### 3. [Windows 11 Boots Natively on Modified PS5 Consoles as PSWloader Adds AMD GPU Support](<https://joho-todai.com/en/modified-ps5-windows-11-native-boot-pswloader-amd-gpu/>)
+### 2. [CVE-2026-118520 - Bookster &#60;= 3.3.0 - Authenticated (Subscriber+) Remote Code Execution via 'sanitize&#95;callback' JSON Parameter](<https://cvefeed.io/vuln/detail/CVE-2026-118520>)
 
-**Joho no Todai** · News · Dec 22, 2026
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 23, 2026
 
-The unofficial PSWloader tool boots Windows 11 on supported modified PS5 consoles without a virtual machine. A development release on December 20 also added transfer of DualSense pairing information from PS5 to Windows.
+CVE ID :CVE-2026-118520 Published : Dec. 23, 2026, 2:25 a.m. | 47 minutes ago Description :The Bookster – Appointment Booking Management System plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 3.3.0 via the '' parameter parameter.
 
-[Read article →](<https://joho-todai.com/en/modified-ps5-windows-11-native-boot-pswloader-amd-gpu/>)
-
----
-
-### 4. [Making a Sub-250 Gram Long-Range Flying Wing Drone](<https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/>)
-
-**Hackaday** · Article · Dec 22, 2026
-
-There are many ways to build flying drones, each with its own advantages and limitations. For &#91;Adam Hajek&#93; the goal was to make a light-weight, long-range and ideally very cheap …read more
-
-[Read article →](<https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/>)
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-118520>)
 
 ---
 
-### 5. [IonQ | Reading Between the Lines: How Quantum Policy Will Be Shaped in 2027](<https://ionq.com/blog/reading-between-the-lines-how-quantum-policy-will-be-shaped-in-2027>)
+### 3. [FTC and Two States Sue Roblox and CEO, Alleging Parents Were Misled About Children's Chat Restrictions](<https://joho-todai.com/en/ftc-states-sue-roblox-ceo-child-chat-deception/>)
 
-**IonQ** · Article · Dec 22, 2026
+**Joho no Todai** · News · Dec 23, 2026
 
-Page 2,071 of the House’s National Defense Authorization Act (NDAA) text released on December 8 includes a small item on quantum computing.
+The FTC, Utah, and Pennsylvania sued Roblox and its CEO. They allege the company failed to clearly tell parents that children could still communicate with others in some games even after chat was turned off.
 
-[Read article →](<https://ionq.com/blog/reading-between-the-lines-how-quantum-policy-will-be-shaped-in-2027>)
+[Read article →](<https://joho-todai.com/en/ftc-states-sue-roblox-ceo-child-chat-deception/>)
+
+---
+
+### 4. [AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update](<https://www.phoronix.com/news/Linux-7.5-Scheduler-Win>)
+
+**Phoronix** · News · Dec 23, 2026
+
+The Linux scheduler updates were merged already for the Linux 7.5 holiday merge window. For those deploying at least AMD EPYC servers and making use of Cache Aware Scheduling, this next kernel version has the potential of delivering some additional performance gains...
+
+[Read article →](<https://www.phoronix.com/news/Linux-7.5-Scheduler-Win>)
+
+---
+
+### 5. [Google reportedly testing new advertising features in AI search results](<https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/>)
+
+**SiliconANGLE** · News · Dec 23, 2026
+
+Google LLC is reportedly exploring new ways of monetizing its search engine’s AI Overviews and AI Mode features. Sources told the Wall Street Journal late Monday that the company is experimenting with additional ad formats.
+
+[Read article →](<https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/>)
 
 
 ---
 
-Updated 2026-12-22 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-23 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
