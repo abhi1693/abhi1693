@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Xbox Live Restored After About Six and a Half Hours: CTO Apologizes for Cloud Server Synchronization Failure](<https://joho-todai.com/en/xbox-live-outage-6-hour-cloud-sync-issue/>)
+### 1. [Linux now runs on most Apple Silicon Macs, all the way up to the M6](<https://www.techspot.com/news/115084-linux-now-runs-most-apple-silicon-macs-all.html>)
 
-**Joho no Todai** · News · Dec 23, 2026
+**TechSpot** · News · Dec 24, 2026
 
-An Xbox Live sign-in outage that began early on December 22, Pacific Standard Time, was resolved after about six and a half hours.
+Until now, that job has mostly fallen to Asahi Linux, which released its first version for M1 Macs in 2022 and later got big games running on them. But as of November, its M4 and M5 builds could only boot to a text terminal.
 
-[Read article →](<https://joho-todai.com/en/xbox-live-outage-6-hour-cloud-sync-issue/>)
-
----
-
-### 2. [CVE-2026-118520 - Bookster &#60;= 3.3.0 - Authenticated (Subscriber+) Remote Code Execution via 'sanitize&#95;callback' JSON Parameter](<https://cvefeed.io/vuln/detail/CVE-2026-118520>)
-
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 23, 2026
-
-CVE ID :CVE-2026-118520 Published : Dec. 23, 2026, 2:25 a.m. | 47 minutes ago Description :The Bookster – Appointment Booking Management System plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 3.3.0 via the '' parameter parameter.
-
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-118520>)
+[Read article →](<https://www.techspot.com/news/115084-linux-now-runs-most-apple-silicon-macs-all.html>)
 
 ---
 
-### 3. [FTC and Two States Sue Roblox and CEO, Alleging Parents Were Misled About Children's Chat Restrictions](<https://joho-todai.com/en/ftc-states-sue-roblox-ceo-child-chat-deception/>)
+### 2. [SpaceX admits to throttling Ukraine’s access to Starlink over unauthorized drone attacks](<https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks/>)
 
-**Joho no Todai** · News · Dec 23, 2026
+**SiliconANGLE** · News · Dec 24, 2026
 
-The FTC, Utah, and Pennsylvania sued Roblox and its CEO. They allege the company failed to clearly tell parents that children could still communicate with others in some games even after chat was turned off.
+Elon Musk’s Space Exploration Technologies Corp. has admitted to throttling Ukraine’s access to the Starlink satellite internet service in October, citing what it suspects was “unauthorized drone use” as the reason for doing so.
 
-[Read article →](<https://joho-todai.com/en/ftc-states-sue-roblox-ceo-child-chat-deception/>)
-
----
-
-### 4. [AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update](<https://www.phoronix.com/news/Linux-7.5-Scheduler-Win>)
-
-**Phoronix** · News · Dec 23, 2026
-
-The Linux scheduler updates were merged already for the Linux 7.5 holiday merge window. For those deploying at least AMD EPYC servers and making use of Cache Aware Scheduling, this next kernel version has the potential of delivering some additional performance gains...
-
-[Read article →](<https://www.phoronix.com/news/Linux-7.5-Scheduler-Win>)
+[Read article →](<https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks/>)
 
 ---
 
-### 5. [Google reportedly testing new advertising features in AI search results](<https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/>)
+### 3. [“Vibe Hardware” is here, and it can design an entire product for you, down to the circuit board](<https://www.yankodesign.com/2026/12/23/vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board/>)
 
-**SiliconANGLE** · News · Dec 23, 2026
+**Yanko Design** · Article · Dec 24, 2026
 
-Google LLC is reportedly exploring new ways of monetizing its search engine’s AI Overviews and AI Mode features. Sources told the Wall Street Journal late Monday that the company is experimenting with additional ad formats.
+“Vibe Hardware” is here, and it can design an entire product for you, down to the circuit board I believe everyone has at least one million-dollar idea in their lifetime. I’m pretty sure I’ve had four or five, mostly in the shower. The...
 
-[Read article →](<https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/>)
+[Read article →](<https://www.yankodesign.com/2026/12/23/vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board/>)
+
+---
+
+### 4. [U.S. and China agree to a 6-month truce, but the prospect of a new trade war lingers](<https://siliconangle.com/2026/12/23/u-s-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/>)
+
+**SiliconANGLE** · News · Dec 24, 2026
+
+The U.S. and China have agreed to extend their trade truce for six more months, the White House said Wednesday, pushing back a deadline to keep tariffs capped until next summer.
+
+[Read article →](<https://siliconangle.com/2026/12/23/u-s-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/>)
+
+---
+
+### 5. [Independent Developer Writes Open Letter on ChatGPT's Shared Usage Quota, Builds Local AI to Reduce OpenAI Dependence](<https://joho-todai.com/en/chatgpt-usage-quota-standardization-independent-developers-open-letter/>)
+
+**Joho no Todai** · News · Dec 24, 2026
+
+ChatGPT's paid plans moved to a shared usage quota in December. In an open letter, independent developer Bryce Morgan asks OpenAI for consumption records and numerical comparisons of the old and new allowances while building a local AI setup to reduce his dependence on the…
+
+[Read article →](<https://joho-todai.com/en/chatgpt-usage-quota-standardization-independent-developers-open-letter/>)
 
 
 ---
 
-Updated 2026-12-23 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-24 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
