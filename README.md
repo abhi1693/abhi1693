@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Linux now runs on most Apple Silicon Macs, all the way up to the M6](<https://www.techspot.com/news/115084-linux-now-runs-most-apple-silicon-macs-all.html>)
+### 1. [China’s MiniMax is using its most advanced frontier model to enhance domestic chip design](<https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/>)
 
-**TechSpot** · News · Dec 24, 2026
+**SiliconANGLE** · News · Dec 25, 2026
 
-Until now, that job has mostly fallen to Asahi Linux, which released its first version for M1 Macs in 2022 and later got big games running on them. But as of November, its M4 and M5 builds could only boot to a text terminal.
+Leading Chinese artificial intelligence model maker MiniMax Group Inc. said today it’s going to collaborate with four domestic electronic design automation software firms to try and enhance their software with AI.
 
-[Read article →](<https://www.techspot.com/news/115084-linux-now-runs-most-apple-silicon-macs-all.html>)
+[Read article →](<https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/>)
 
 ---
 
-### 2. [SpaceX admits to throttling Ukraine’s access to Starlink over unauthorized drone attacks](<https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks/>)
+### 2. [Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards](<https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/>)
+
+**SiliconANGLE** · News · Dec 25, 2026
+
+Anthropic PBC has repeatedly cried foul at Chinese artificial intelligence firms for allegedly “distilling” its models to enhance their own, but now it’s getting a taste of its own medicine after being accused of aggressively scraping data from Chinese podcasters.
+
+[Read article →](<https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/>)
+
+---
+
+### 3. [LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns](<https://www.phoronix.com/news/LZ4-1.12-Released>)
+
+**Phoronix** · Release · Dec 25, 2026
+
+Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the changes are AI generated.
+
+[Read article →](<https://www.phoronix.com/news/LZ4-1.12-Released>)
+
+---
+
+### 4. [Trump says he will sign chip-focused Export Controls Modernization Act](<https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/>)
 
 **SiliconANGLE** · News · Dec 24, 2026
 
-Elon Musk’s Space Exploration Technologies Corp. has admitted to throttling Ukraine’s access to the Starlink satellite internet service in October, citing what it suspects was “unauthorized drone use” as the reason for doing so.
+U.S. President Donald Trump today said he plans to sign the chip export legislation passed by Congress on Monday. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News.
 
-[Read article →](<https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks/>)
-
----
-
-### 3. [“Vibe Hardware” is here, and it can design an entire product for you, down to the circuit board](<https://www.yankodesign.com/2026/12/23/vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board/>)
-
-**Yanko Design** · Article · Dec 24, 2026
-
-“Vibe Hardware” is here, and it can design an entire product for you, down to the circuit board I believe everyone has at least one million-dollar idea in their lifetime. I’m pretty sure I’ve had four or five, mostly in the shower. The...
-
-[Read article →](<https://www.yankodesign.com/2026/12/23/vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board/>)
+[Read article →](<https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/>)
 
 ---
 
-### 4. [U.S. and China agree to a 6-month truce, but the prospect of a new trade war lingers](<https://siliconangle.com/2026/12/23/u-s-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/>)
+### 5. [Texas bill would classify AI as a product, not a person, and bar it from marriage](<https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/>)
 
 **SiliconANGLE** · News · Dec 24, 2026
 
-The U.S. and China have agreed to extend their trade truce for six more months, the White House said Wednesday, pushing back a deadline to keep tariffs capped until next summer.
+Artificial intelligence systems would be barred from marrying, owning property or sitting on a corporate board in Texas under a new state Senate bill that classifies AI as a product rather than a person.
 
-[Read article →](<https://siliconangle.com/2026/12/23/u-s-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/>)
-
----
-
-### 5. [Independent Developer Writes Open Letter on ChatGPT's Shared Usage Quota, Builds Local AI to Reduce OpenAI Dependence](<https://joho-todai.com/en/chatgpt-usage-quota-standardization-independent-developers-open-letter/>)
-
-**Joho no Todai** · News · Dec 24, 2026
-
-ChatGPT's paid plans moved to a shared usage quota in December. In an open letter, independent developer Bryce Morgan asks OpenAI for consumption records and numerical comparisons of the old and new allowances while building a local AI setup to reduce his dependence on the…
-
-[Read article →](<https://joho-todai.com/en/chatgpt-usage-quota-standardization-independent-developers-open-letter/>)
+[Read article →](<https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/>)
 
 
 ---
 
-Updated 2026-12-24 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-25 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
