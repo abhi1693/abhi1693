@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [China’s MiniMax is using its most advanced frontier model to enhance domestic chip design](<https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/>)
+### 1. [Claude Opus Allegedly Removed Protein Sequences From Training Data Without Notice, Raising Reproducibility Concerns](<https://joho-todai.com/en/claude-opus-protein-sequence-removal-reproducibility-concerns/>)
 
-**SiliconANGLE** · News · Dec 25, 2026
+**Joho no Todai** · News · Dec 26, 2026
 
-Leading Chinese artificial intelligence model maker MiniMax Group Inc. said today it’s going to collaborate with four domestic electronic design automation software firms to try and enhance their software with AI.
+Entire protein sequences were reportedly missing from training data prepared using Claude Opus. No change notification appeared, and the team discovered the omissions only by visually inspecting examples individually.
 
-[Read article →](<https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/>)
-
----
-
-### 2. [Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards](<https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/>)
-
-**SiliconANGLE** · News · Dec 25, 2026
-
-Anthropic PBC has repeatedly cried foul at Chinese artificial intelligence firms for allegedly “distilling” its models to enhance their own, but now it’s getting a taste of its own medicine after being accused of aggressively scraping data from Chinese podcasters.
-
-[Read article →](<https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/>)
+[Read article →](<https://joho-todai.com/en/claude-opus-protein-sequence-removal-reproducibility-concerns/>)
 
 ---
 
-### 3. [LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns](<https://www.phoronix.com/news/LZ4-1.12-Released>)
+### 2. [Windows 11 Preview Boots on Athlon 64 3400+ as WinPOPBit 1.1 Adds Core 2 Duo Support](<https://joho-todai.com/en/windows-11-athlon-64-3400-winpopbit-1-1-core-2-duo/>)
 
-**Phoronix** · Release · Dec 25, 2026
+**Joho no Todai** · News · Dec 26, 2026
 
-Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the changes are AI generated.
+A Windows 11 development build has booted on AMD's single-core Athlon 64 3400+, introduced in 2004. How can processing continue when the CPU cannot execute instructions Windows uses?
 
-[Read article →](<https://www.phoronix.com/news/LZ4-1.12-Released>)
-
----
-
-### 4. [Trump says he will sign chip-focused Export Controls Modernization Act](<https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/>)
-
-**SiliconANGLE** · News · Dec 24, 2026
-
-U.S. President Donald Trump today said he plans to sign the chip export legislation passed by Congress on Monday. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News.
-
-[Read article →](<https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/>)
+[Read article →](<https://joho-todai.com/en/windows-11-athlon-64-3400-winpopbit-1-1-core-2-duo/>)
 
 ---
 
-### 5. [Texas bill would classify AI as a product, not a person, and bar it from marriage](<https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/>)
+### 3. [WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need](<https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/>)
 
-**SiliconANGLE** · News · Dec 24, 2026
+**Hackaday** · News · Dec 26, 2026
 
-Artificial intelligence systems would be barred from marrying, owning property or sitting on a corporate board in Texas under a new state Senate bill that classifies AI as a product rather than a person.
+Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to …read more
 
-[Read article →](<https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/>)
+[Read article →](<https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/>)
+
+---
+
+### 4. [Windows 11 Error 0x800f081f Persists After Official Repair: Removing Graphics Tools Allowed December Update in One Case](<https://joho-todai.com/en/windows-11-0x800f081f-december-update-graphics-tools/>)
+
+**Joho no Todai** · News · Dec 26, 2026
+
+A Windows 11 PC reportedly failed to install the December update with error 0x800f081f, and its OS build stayed unchanged even after Microsoft's recommended repair. Using component names in the update logs as clues, the poster removed Graphics Tools and installed the update.
+
+[Read article →](<https://joho-todai.com/en/windows-11-0x800f081f-december-update-graphics-tools/>)
+
+---
+
+### 5. [CVE-2026-160121 - Mockoon 5.1.0 before 9.12.0 Denial of Service via File Descriptor Leak](<https://cvefeed.io/vuln/detail/CVE-2026-160121>)
+
+**Latest High/Critical Vulnerabilitiy Feed** · Article · Dec 26, 2026
+
+CVE ID :CVE-2026-160121 Published : Dec. 26, 2026, 2:19 a.m. | 24 minutes ago Description :Mockoon @mockoon/commons-server 5.1.0 before 9.12.0 contains a file descriptor leak vulnerability in MockoonServer file serving that allows unauthenticated attackers to exhaust descriptors via Range headers.
+
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-160121>)
 
 
 ---
 
-Updated 2026-12-25 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-26 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
