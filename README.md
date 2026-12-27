@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Claude Opus Allegedly Removed Protein Sequences From Training Data Without Notice, Raising Reproducibility Concerns](<https://joho-todai.com/en/claude-opus-protein-sequence-removal-reproducibility-concerns/>)
+### 1. [YOLO Language and Mac Development Environment Released, Running AI-Written Code Natively on the Spot](<https://joho-todai.com/en/yolo-mac-development-environment-ai-code-native-execution/>)
 
-**Joho no Todai** · News · Dec 26, 2026
+**Joho no Todai** · Article · Dec 27, 2026
 
-Entire protein sequences were reportedly missing from training data prepared using Claude Opus. No change notification appeared, and the team discovered the omissions only by visually inspecting examples individually.
+Try an AI-built tool on your Mac, then ask for changes in chat. The YOLO language marks variables modified by functions with exclamation points to make AI-written code easier for people to inspect.
 
-[Read article →](<https://joho-todai.com/en/claude-opus-protein-sequence-removal-reproducibility-concerns/>)
-
----
-
-### 2. [Windows 11 Preview Boots on Athlon 64 3400+ as WinPOPBit 1.1 Adds Core 2 Duo Support](<https://joho-todai.com/en/windows-11-athlon-64-3400-winpopbit-1-1-core-2-duo/>)
-
-**Joho no Todai** · News · Dec 26, 2026
-
-A Windows 11 development build has booted on AMD's single-core Athlon 64 3400+, introduced in 2004. How can processing continue when the CPU cannot execute instructions Windows uses?
-
-[Read article →](<https://joho-todai.com/en/windows-11-athlon-64-3400-winpopbit-1-1-core-2-duo/>)
+[Read article →](<https://joho-todai.com/en/yolo-mac-development-environment-ai-code-native-execution/>)
 
 ---
 
-### 3. [WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need](<https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/>)
+### 2. [Hydra 0.2.0 Enables Remote Linux Terminal Access Without SSH, a VPN, or Exposed UDP Ports](<https://joho-todai.com/en/hydra-0-2-0-remote-linux-terminal-control/>)
 
-**Hackaday** · News · Dec 26, 2026
+**Joho no Todai** · Tutorial · Dec 27, 2026
 
-Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to …read more
+You may control your home Linux server but be unable to change a shared apartment router. Hydra 0.2.0, a Pi Roam plugin, provides remote Linux terminal access without SSH, a VPN, or port forwarding.
 
-[Read article →](<https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/>)
-
----
-
-### 4. [Windows 11 Error 0x800f081f Persists After Official Repair: Removing Graphics Tools Allowed December Update in One Case](<https://joho-todai.com/en/windows-11-0x800f081f-december-update-graphics-tools/>)
-
-**Joho no Todai** · News · Dec 26, 2026
-
-A Windows 11 PC reportedly failed to install the December update with error 0x800f081f, and its OS build stayed unchanged even after Microsoft's recommended repair. Using component names in the update logs as clues, the poster removed Graphics Tools and installed the update.
-
-[Read article →](<https://joho-todai.com/en/windows-11-0x800f081f-december-update-graphics-tools/>)
+[Read article →](<https://joho-todai.com/en/hydra-0-2-0-remote-linux-terminal-control/>)
 
 ---
 
-### 5. [CVE-2026-160121 - Mockoon 5.1.0 before 9.12.0 Denial of Service via File Descriptor Leak](<https://cvefeed.io/vuln/detail/CVE-2026-160121>)
+### 3. [Nearly 90% of Obsidian Survey Respondents Value Local Storage and Offline Use](<https://joho-todai.com/en/obsidian-users-local-storage-offline-usage/>)
 
-**Latest High/Critical Vulnerabilitiy Feed** · Article · Dec 26, 2026
+**Joho no Todai** · News · Dec 27, 2026
 
-CVE ID :CVE-2026-160121 Published : Dec. 26, 2026, 2:19 a.m. | 24 minutes ago Description :Mockoon @mockoon/commons-server 5.1.0 before 9.12.0 contains a file descriptor leak vulnerability in MockoonServer file serving that allows unauthenticated attackers to exhaust descriptors via Range headers.
+Asked what they liked about Obsidian, nearly 90% of respondents cited storing notes on their devices and using them offline. How many, then, use their notes without syncing?
 
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-160121>)
+[Read article →](<https://joho-todai.com/en/obsidian-users-local-storage-offline-usage/>)
+
+---
+
+### 4. [Cyberattack Abusing AI Tool ARTEX Forces US Hospitals to Switch to Paper Records](<https://joho-todai.com/en/artex-ai-tool-cyberattack-us-hospital-paper-records/>)
+
+**Joho no Todai** · News · Dec 27, 2026
+
+US healthcare group Orlando Health switched to paper records after a cyberattack, and its imaging centers asked patients to bring paper orders. One patient arrived with two orders but still could not get her scheduled tests.
+
+[Read article →](<https://joho-todai.com/en/artex-ai-tool-cyberattack-us-hospital-paper-records/>)
+
+---
+
+### 5. [Yotpo Data Breach Affects Millions Worldwide, Including IKEA and Casio Customers](<https://joho-todai.com/en/yotpo-data-breach-ikea-casio-millions-affected/>)
+
+**Joho no Todai** · News · Dec 27, 2026
+
+US review management provider Yotpo suffered a data breach affecting customers of companies including IKEA in Germany and Casio. At Dospara, product names and order numbers from roughly 11 years of orders may also have leaked.
+
+[Read article →](<https://joho-todai.com/en/yotpo-data-breach-ikea-casio-millions-affected/>)
 
 
 ---
 
-Updated 2026-12-26 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-27 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
