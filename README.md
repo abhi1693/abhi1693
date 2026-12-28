@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [YOLO Language and Mac Development Environment Released, Running AI-Written Code Natively on the Spot](<https://joho-todai.com/en/yolo-mac-development-environment-ai-code-native-execution/>)
+### 1. [Asahi Linux Adds KVM Support Across Apple’s M3 Series and Improves MacBook Trackpads](<https://joho-todai.com/en/asahi-linux-apple-m3-kvm-macbook-trackpad/>)
 
-**Joho no Todai** · Article · Dec 27, 2026
+**Joho no Todai** · News · Dec 28, 2026
 
-Try an AI-built tool on your Mac, then ask for changes in chat. The YOLO language marks variables modified by functions with exclamation points to make AI-written code easier for people to inspect.
+Asahi Linux now supports CPU-assisted virtualization across Apple’s M3 series. On MacBooks, it also uses the trackpad’s distinction between fingers and palms to reduce accidental input while typing.
 
-[Read article →](<https://joho-todai.com/en/yolo-mac-development-environment-ai-code-native-execution/>)
-
----
-
-### 2. [Hydra 0.2.0 Enables Remote Linux Terminal Access Without SSH, a VPN, or Exposed UDP Ports](<https://joho-todai.com/en/hydra-0-2-0-remote-linux-terminal-control/>)
-
-**Joho no Todai** · Tutorial · Dec 27, 2026
-
-You may control your home Linux server but be unable to change a shared apartment router. Hydra 0.2.0, a Pi Roam plugin, provides remote Linux terminal access without SSH, a VPN, or port forwarding.
-
-[Read article →](<https://joho-todai.com/en/hydra-0-2-0-remote-linux-terminal-control/>)
+[Read article →](<https://joho-todai.com/en/asahi-linux-apple-m3-kvm-macbook-trackpad/>)
 
 ---
 
-### 3. [Nearly 90% of Obsidian Survey Respondents Value Local Storage and Offline Use](<https://joho-todai.com/en/obsidian-users-local-storage-offline-usage/>)
+### 2. [Seagate Sends Another Cyberpunk 2077 Limited-Edition SSD: Five Improvements the Owner Wants](<https://joho-todai.com/en/cyberpunk-2077-seagate-ssd-5-improvements/>)
 
-**Joho no Todai** · News · Dec 27, 2026
+**Joho no Todai** · News · Dec 28, 2026
 
-Asked what they liked about Obsidian, nearly 90% of respondents cited storing notes on their devices and using them offline. How many, then, use their notes without syncing?
+Seagate sent the same limited-edition SSD to a customer who said the company had disposed of the Cyberpunk 2077 drive submitted for data recovery. Grateful for the compensation, the owner nevertheless asked whether the same response would have come without a viral video.
 
-[Read article →](<https://joho-todai.com/en/obsidian-users-local-storage-offline-usage/>)
-
----
-
-### 4. [Cyberattack Abusing AI Tool ARTEX Forces US Hospitals to Switch to Paper Records](<https://joho-todai.com/en/artex-ai-tool-cyberattack-us-hospital-paper-records/>)
-
-**Joho no Todai** · News · Dec 27, 2026
-
-US healthcare group Orlando Health switched to paper records after a cyberattack, and its imaging centers asked patients to bring paper orders. One patient arrived with two orders but still could not get her scheduled tests.
-
-[Read article →](<https://joho-todai.com/en/artex-ai-tool-cyberattack-us-hospital-paper-records/>)
+[Read article →](<https://joho-todai.com/en/cyberpunk-2077-seagate-ssd-5-improvements/>)
 
 ---
 
-### 5. [Yotpo Data Breach Affects Millions Worldwide, Including IKEA and Casio Customers](<https://joho-todai.com/en/yotpo-data-breach-ikea-casio-millions-affected/>)
+### 3. [CVE-2026-160679 - Magic before 24.5.19 Denial of Service via Expression with Unlimited Iterators](<https://cvefeed.io/vuln/detail/CVE-2026-160679>)
 
-**Joho no Todai** · News · Dec 27, 2026
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 28, 2026
 
-US review management provider Yotpo suffered a data breach affecting customers of companies including IKEA in Germany and Casio. At Dospara, product names and order numbers from roughly 11 years of orders may also have leaked.
+CVE ID :CVE-2026-160679 Published : Dec. 28, 2026, 2:19 a.m. | 13 minutes ago Description :Magic before 24.5.19 contains an uncontrolled recursion vulnerability in lambda expression evaluation that allows unauthenticated attackers to crash the server by chaining unlimited iterators.
 
-[Read article →](<https://joho-todai.com/en/yotpo-data-breach-ikea-casio-millions-affected/>)
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-160679>)
+
+---
+
+### 4. [CVE-2026-160677 - Magic before 24.5.19 Denial of Service via Self-Referencing &#91;apply&#93; Argument](<https://cvefeed.io/vuln/detail/CVE-2026-160677>)
+
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 28, 2026
+
+CVE ID :CVE-2026-160677 Published : Dec. 28, 2026, 2:19 a.m. | 13 minutes ago Description :Magic before 24.5.19 contains an uncontrolled recursion vulnerability in the &#91;apply&#93; slot, where Transform() in Apply.cs recurses into template children without any depth limit.
+
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-160677>)
+
+---
+
+### 5. [CVE-2026-160667 - Magic before 24.5.19 Mail Credential Disclosure via Empty Server Override Fields](<https://cvefeed.io/vuln/detail/CVE-2026-160667>)
+
+**Latest High/Critical Vulnerabilitiy Feed** · Article · Dec 28, 2026
+
+CVE ID :CVE-2026-160667 Published : Dec. 28, 2026, 2:19 a.m. | 13 minutes ago Description :Magic before 24.5.19 contains an insufficiently protected credentials vulnerability in the mail plugin helpers that allows sandboxed users to leak configured mail credentials via empty server override fields.
+
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-160667>)
 
 
 ---
 
-Updated 2026-12-27 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-28 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
