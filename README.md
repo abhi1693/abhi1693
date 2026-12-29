@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Asahi Linux Adds KVM Support Across Apple’s M3 Series and Improves MacBook Trackpads](<https://joho-todai.com/en/asahi-linux-apple-m3-kvm-macbook-trackpad/>)
+### 1. [NVIDIA Reportedly Reorganizes AI Chip Testing as GPU Designs Grow More Complex](<https://joho-todai.com/en/nvidia-ai-chip-inspection-reorganization/>)
 
-**Joho no Todai** · News · Dec 28, 2026
+**Joho no Todai** · News · Dec 29, 2026
 
-Asahi Linux now supports CPU-assisted virtualization across Apple’s M3 series. On MacBooks, it also uses the trackpad’s distinction between fingers and palms to reduce accidental input while typing.
+NVIDIA is reportedly reorganizing its pre-shipment chip testing operation. An executive who led test methodology development will oversee multiple teams responsible for testing and characterizing GPUs and other processors.
 
-[Read article →](<https://joho-todai.com/en/asahi-linux-apple-m3-kvm-macbook-trackpad/>)
-
----
-
-### 2. [Seagate Sends Another Cyberpunk 2077 Limited-Edition SSD: Five Improvements the Owner Wants](<https://joho-todai.com/en/cyberpunk-2077-seagate-ssd-5-improvements/>)
-
-**Joho no Todai** · News · Dec 28, 2026
-
-Seagate sent the same limited-edition SSD to a customer who said the company had disposed of the Cyberpunk 2077 drive submitted for data recovery. Grateful for the compensation, the owner nevertheless asked whether the same response would have come without a viral video.
-
-[Read article →](<https://joho-todai.com/en/cyberpunk-2077-seagate-ssd-5-improvements/>)
+[Read article →](<https://joho-todai.com/en/nvidia-ai-chip-inspection-reorganization/>)
 
 ---
 
-### 3. [CVE-2026-160679 - Magic before 24.5.19 Denial of Service via Expression with Unlimited Iterators](<https://cvefeed.io/vuln/detail/CVE-2026-160679>)
+### 2. [CISA Adds Movable Type CVE-2026-139968 to Known Exploited Vulnerabilities Catalog](<https://joho-todai.com/en/cisa-movable-type-cve-2026-139968-exploited-vulnerabilities/>)
 
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 28, 2026
+**Joho no Todai** · News · Dec 29, 2026
 
-CVE ID :CVE-2026-160679 Published : Dec. 28, 2026, 2:19 a.m. | 13 minutes ago Description :Magic before 24.5.19 contains an uncontrolled recursion vulnerability in lambda expression evaluation that allows unauthenticated attackers to crash the server by chaining unlimited iterators.
+CISA added a Movable Type vulnerability to its Known Exploited Vulnerabilities catalog on December 28. Versions patched on December 1 may still allow unauthenticated server-side code execution, prompting Six Apart to release another update on December 22.
 
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-160679>)
-
----
-
-### 4. [CVE-2026-160677 - Magic before 24.5.19 Denial of Service via Self-Referencing &#91;apply&#93; Argument](<https://cvefeed.io/vuln/detail/CVE-2026-160677>)
-
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 28, 2026
-
-CVE ID :CVE-2026-160677 Published : Dec. 28, 2026, 2:19 a.m. | 13 minutes ago Description :Magic before 24.5.19 contains an uncontrolled recursion vulnerability in the &#91;apply&#93; slot, where Transform() in Apply.cs recurses into template children without any depth limit.
-
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-160677>)
+[Read article →](<https://joho-todai.com/en/cisa-movable-type-cve-2026-139968-exploited-vulnerabilities/>)
 
 ---
 
-### 5. [CVE-2026-160667 - Magic before 24.5.19 Mail Credential Disclosure via Empty Server Override Fields](<https://cvefeed.io/vuln/detail/CVE-2026-160667>)
+### 3. [Linux Kernel Staging Faces a Rethink as Easy Fixes Run Out](<https://joho-todai.com/en/linux-kernel-staging-future-review/>)
 
-**Latest High/Critical Vulnerabilitiy Feed** · Article · Dec 28, 2026
+**Joho no Todai** · News · Dec 29, 2026
 
-CVE ID :CVE-2026-160667 Published : Dec. 28, 2026, 2:19 a.m. | 13 minutes ago Description :Magic before 24.5.19 contains an insufficiently protected credentials vulnerability in the mail plugin helpers that allows sandboxed users to leak configured mail credentials via empty server override fields.
+The staging changes for Linux 7.5 comprise 30 patches and a net reduction of just 65 lines. Maintainer Greg Kroah-Hartman says the next development cycle will determine whether the remaining drivers move to their proper places in the mainline tree or are deleted.
 
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-160667>)
+[Read article →](<https://joho-todai.com/en/linux-kernel-staging-future-review/>)
+
+---
+
+### 4. [OpenAI’s Codex Cloud adds support for live app previews on iPhones and iPads](<https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/>)
+
+**SiliconANGLE** · News · Dec 29, 2026
+
+OpenAI Group PBC said today it has added live iPhone and iPad application previews to its coding tool Codex Cloud.
+
+[Read article →](<https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/>)
+
+---
+
+### 5. [Intel Data Collection Program Reportedly Writes 11.5 GB a Day to SSD, Rewriting Files About 80 Times Over](<https://joho-todai.com/en/intel-ssd-writes-11-5gb-daily/>)
+
+**Joho no Todai** · News · Dec 29, 2026
+
+Measurements reportedly show Intel's opt-in data collection program writing 11.5 GB a day to a laptop SSD and 2.3 GB even in an almost idle virtual machine. Replaying the records with saves batched once a minute required just 68 MB.
+
+[Read article →](<https://joho-todai.com/en/intel-ssd-writes-11-5gb-daily/>)
 
 
 ---
 
-Updated 2026-12-28 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-29 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
