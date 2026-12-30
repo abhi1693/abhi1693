@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [NVIDIA Reportedly Reorganizes AI Chip Testing as GPU Designs Grow More Complex](<https://joho-todai.com/en/nvidia-ai-chip-inspection-reorganization/>)
+### 1. [Linux MuQSS Scheduler Update Fixes CPU Load Not Reaching Frequency Control](<https://joho-todai.com/en/linux-muqss-scheduler-update-cpu-load-frequency-fix/>)
 
-**Joho no Todai** · News · Dec 29, 2026
+**Joho no Todai** · News · Dec 30, 2026
 
-NVIDIA is reportedly reorganizing its pre-shipment chip testing operation. An executive who led test methodology development will oversee multiple teams responsible for testing and characterizing GPUs and other processors.
+An update to desktop-focused Linux scheduler MuQSS fixes CPU utilization failing to reach frequency control. The offending line had persisted since development resumed in August after roughly five years.
 
-[Read article →](<https://joho-todai.com/en/nvidia-ai-chip-inspection-reorganization/>)
-
----
-
-### 2. [CISA Adds Movable Type CVE-2026-139968 to Known Exploited Vulnerabilities Catalog](<https://joho-todai.com/en/cisa-movable-type-cve-2026-139968-exploited-vulnerabilities/>)
-
-**Joho no Todai** · News · Dec 29, 2026
-
-CISA added a Movable Type vulnerability to its Known Exploited Vulnerabilities catalog on December 28. Versions patched on December 1 may still allow unauthenticated server-side code execution, prompting Six Apart to release another update on December 22.
-
-[Read article →](<https://joho-todai.com/en/cisa-movable-type-cve-2026-139968-exploited-vulnerabilities/>)
+[Read article →](<https://joho-todai.com/en/linux-muqss-scheduler-update-cpu-load-frequency-fix/>)
 
 ---
 
-### 3. [Linux Kernel Staging Faces a Rethink as Easy Fixes Run Out](<https://joho-todai.com/en/linux-kernel-staging-future-review/>)
+### 2. [Leaked Audio Reveals Meta AI Chief's Stark Predictions About Humanity's Future](<https://tech.slashdot.org/story/26/12/30/0233237/leaked-audio-reveals-meta-ai-chiefs-stark-predictions-about-humanitys-future>)
 
-**Joho no Todai** · News · Dec 29, 2026
+**Slashdot** · News
 
-The staging changes for Linux 7.5 comprise 30 patches and a net reduction of just 65 lines. Maintainer Greg Kroah-Hartman says the next development cycle will determine whether the remaining drivers move to their proper places in the mainline tree or are deleted.
+An anonymous reader quotes a report from The New York Times: In recent months, Mark Zuckerberg, the co-founder and chief executive of Meta, has repeatedly argued that the leading artificial intelligence labs should work to empower human workers rather than replace them (alternative source).
 
-[Read article →](<https://joho-todai.com/en/linux-kernel-staging-future-review/>)
-
----
-
-### 4. [OpenAI’s Codex Cloud adds support for live app previews on iPhones and iPads](<https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/>)
-
-**SiliconANGLE** · News · Dec 29, 2026
-
-OpenAI Group PBC said today it has added live iPhone and iPad application previews to its coding tool Codex Cloud.
-
-[Read article →](<https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/>)
+[Read article →](<https://tech.slashdot.org/story/26/12/30/0233237/leaked-audio-reveals-meta-ai-chiefs-stark-predictions-about-humanitys-future>)
 
 ---
 
-### 5. [Intel Data Collection Program Reportedly Writes 11.5 GB a Day to SSD, Rewriting Files About 80 Times Over](<https://joho-todai.com/en/intel-ssd-writes-11-5gb-daily/>)
+### 3. [Samsung 980 PRO 2TB Turns Read-Only After 856 TB Written, Records 75,899 Media Errors](<https://joho-todai.com/en/samsung-980-pro-2tb-read-only-error-75899/>)
 
-**Joho no Todai** · News · Dec 29, 2026
+**Joho no Todai** · News · Dec 30, 2026
 
-Measurements reportedly show Intel's opt-in data collection program writing 11.5 GB a day to a laptop SSD and 2.3 GB even in an almost idle virtual machine. Replaying the records with saves batched once a minute required just 68 MB.
+A Samsung 980 PRO 2TB suddenly became read-only after writes totaling about 71% of its warranty limit. SMART estimated only 19% of endurance used, but available spare capacity was already zero.
 
-[Read article →](<https://joho-todai.com/en/intel-ssd-writes-11-5gb-daily/>)
+[Read article →](<https://joho-todai.com/en/samsung-980-pro-2tb-read-only-error-75899/>)
+
+---
+
+### 4. [Korean PC Parts Surge: SK Hynix Loses About 20.9 Million Yen in Memory, SSD Disappears From Battery Plant](<https://joho-todai.com/en/korea-pc-parts-surge-sk-hynix-20-9-million-yen-memory-theft/>)
+
+**Joho no Todai** · News · Dec 30, 2026
+
+A contractor employee repeatedly stole memory from an SK Hynix factory in 2025 and received a prison sentence the following September. Rising used-parts prices accompany an attempted older-GPU theft at an IT company and suspected SSD theft at a battery plant.
+
+[Read article →](<https://joho-todai.com/en/korea-pc-parts-surge-sk-hynix-20-9-million-yen-memory-theft/>)
+
+---
+
+### 5. [SpaceX Files With FCC for Lunarlink, Up to 605 Satellites Connecting Earth and Moon](<https://joho-todai.com/en/spacex-lunarlink-605-satellites-earth-moon-fcc-filing/>)
+
+**Joho no Todai** · News · Dec 30, 2026
+
+SpaceX has requested FCC authorization for high-speed communications on the lunar surface and aboard spacecraft traveling to the Moon. Of up to 605 satellites, 317 would serve spacecraft, exceeding the 288 intended for the surface.
+
+[Read article →](<https://joho-todai.com/en/spacex-lunarlink-605-satellites-earth-moon-fcc-filing/>)
 
 
 ---
 
-Updated 2026-12-29 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-30 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
