@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Linux MuQSS Scheduler Update Fixes CPU Load Not Reaching Frequency Control](<https://joho-todai.com/en/linux-muqss-scheduler-update-cpu-load-frequency-fix/>)
+### 1. [Honeysnitch Detects Access to Fake Credentials and Looks for AI-Agent Involvement](<https://joho-todai.com/en/honeysnitch-ai-agent-fake-credentials-detection/>)
 
-**Joho no Todai** · News · Dec 30, 2026
+**Joho no Todai** · Article · Dec 31, 2026
 
-An update to desktop-focused Linux scheduler MuQSS fixes CPU utilization failing to reach frequency control. The offending line had persisted since development resumed in August after roughly five years.
+Linux monitoring tool honeysnitch was released on December 31, Japan time. It traces programs attempting to open decoy keys and adds names such as Claude Code or Codex to alerts when their involvement is inferred.
 
-[Read article →](<https://joho-todai.com/en/linux-muqss-scheduler-update-cpu-load-frequency-fix/>)
-
----
-
-### 2. [Leaked Audio Reveals Meta AI Chief's Stark Predictions About Humanity's Future](<https://tech.slashdot.org/story/26/12/30/0233237/leaked-audio-reveals-meta-ai-chiefs-stark-predictions-about-humanitys-future>)
-
-**Slashdot** · News
-
-An anonymous reader quotes a report from The New York Times: In recent months, Mark Zuckerberg, the co-founder and chief executive of Meta, has repeatedly argued that the leading artificial intelligence labs should work to empower human workers rather than replace them (alternative source).
-
-[Read article →](<https://tech.slashdot.org/story/26/12/30/0233237/leaked-audio-reveals-meta-ai-chiefs-stark-predictions-about-humanitys-future>)
+[Read article →](<https://joho-todai.com/en/honeysnitch-ai-agent-fake-credentials-detection/>)
 
 ---
 
-### 3. [Samsung 980 PRO 2TB Turns Read-Only After 856 TB Written, Records 75,899 Media Errors](<https://joho-todai.com/en/samsung-980-pro-2tb-read-only-error-75899/>)
+### 2. [FLOSS Weekly Episode 887: The Fractured Whiteboard](<https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/>)
 
-**Joho no Todai** · News · Dec 30, 2026
+**Hackaday** · Article · Dec 31, 2026
 
-A Samsung 980 PRO 2TB suddenly became read-only after writes totaling about 71% of its warranty limit. SMART estimated only 19% of endurance used, but available spare capacity was already zero.
+This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing …read more
 
-[Read article →](<https://joho-todai.com/en/samsung-980-pro-2tb-read-only-error-75899/>)
-
----
-
-### 4. [Korean PC Parts Surge: SK Hynix Loses About 20.9 Million Yen in Memory, SSD Disappears From Battery Plant](<https://joho-todai.com/en/korea-pc-parts-surge-sk-hynix-20-9-million-yen-memory-theft/>)
-
-**Joho no Todai** · News · Dec 30, 2026
-
-A contractor employee repeatedly stole memory from an SK Hynix factory in 2025 and received a prison sentence the following September. Rising used-parts prices accompany an attempted older-GPU theft at an IT company and suspected SSD theft at a battery plant.
-
-[Read article →](<https://joho-todai.com/en/korea-pc-parts-surge-sk-hynix-20-9-million-yen-memory-theft/>)
+[Read article →](<https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/>)
 
 ---
 
-### 5. [SpaceX Files With FCC for Lunarlink, Up to 605 Satellites Connecting Earth and Moon](<https://joho-todai.com/en/spacex-lunarlink-605-satellites-earth-moon-fcc-filing/>)
+### 3. [SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML](<https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/>)
 
-**Joho no Todai** · News · Dec 30, 2026
+**SiliconANGLE** · News · Dec 31, 2026
 
-SpaceX has requested FCC authorization for high-speed communications on the lunar surface and aboard spacecraft traveling to the Moon. Of up to 605 satellites, 317 would serve spacecraft, exceeding the 288 intended for the surface.
+South Korean chip giant SK hynix Inc. said today it intends to splurge around $6.954 billion on new chipmaking equipment from Netherlands-based ASML Holding N.V. over the next two years.
 
-[Read article →](<https://joho-todai.com/en/spacex-lunarlink-605-satellites-earth-moon-fcc-filing/>)
+[Read article →](<https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/>)
+
+---
+
+### 4. [CVE-2026-162556 - Tenda AC6 httpd formGetPortStatus stack-based overflow](<https://cvefeed.io/vuln/detail/CVE-2026-162556>)
+
+**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 31, 2026
+
+CVE ID :CVE-2026-162556 Published : Dec. 31, 2026, 2 a.m. | 18 minutes ago Description :A vulnerability was determined in Tenda AC6 15.03.05.16. Impacted is the function formGetPortStatus of the component httpd. This manipulation of the argument wan.ipv6.en causes stack-based buffer overflow.
+
+[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-162556>)
+
+---
+
+### 5. [Apex Neural Rendering 0.2.0 Targets DLSS Alternatives on GTX 16, Radeon, and Arc With Upscaling and Ray Reconstruction](<https://joho-todai.com/en/apex-neural-rendering-0-2-0-dlss-alternative/>)
+
+**Joho no Todai** · Opinion · Dec 31, 2026
+
+Apex Neural Rendering brings upscaling and ray reconstruction in DLSS-compatible games to GPUs beyond GeForce RTX. Developed by one person at a U.S.
+
+[Read article →](<https://joho-todai.com/en/apex-neural-rendering-0-2-0-dlss-alternative/>)
 
 
 ---
 
-Updated 2026-12-30 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2026-12-31 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
