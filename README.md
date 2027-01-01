@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Honeysnitch Detects Access to Fake Credentials and Looks for AI-Agent Involvement](<https://joho-todai.com/en/honeysnitch-ai-agent-fake-credentials-detection/>)
+### 1. [Experiment Runs Debian User Space on Google’s Fuchsia OS, Including Unmodified Firefox](<https://joho-todai.com/en/google-fuchsia-debian-userspace-firefox/>)
 
-**Joho no Todai** · Article · Dec 31, 2026
+**Joho no Todai** · News · Jan 01, 2027
 
-Linux monitoring tool honeysnitch was released on December 31, Japan time. It traces programs attempting to open decoy keys and adds names such as Claude Code or Codex to alerts when their involvement is inferred.
+An independent project is running a Debian desktop on Google’s Fuchsia OS. Fuchsia handles requests from Linux applications, allowing Debian’s Firefox and Chromium packages to run unchanged.
 
-[Read article →](<https://joho-todai.com/en/honeysnitch-ai-agent-fake-credentials-detection/>)
-
----
-
-### 2. [FLOSS Weekly Episode 887: The Fractured Whiteboard](<https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/>)
-
-**Hackaday** · Article · Dec 31, 2026
-
-This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing …read more
-
-[Read article →](<https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/>)
+[Read article →](<https://joho-todai.com/en/google-fuchsia-debian-userspace-firefox/>)
 
 ---
 
-### 3. [SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML](<https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/>)
+### 2. [Foxit Console Vulnerability Exposes Microsoft 365 Integration Secrets, Requiring Manual Deletion Even After Patching](<https://joho-todai.com/en/foxit-vulnerability-microsoft-365-data-leak-manual-deletion/>)
 
-**SiliconANGLE** · News · Dec 31, 2026
+**Joho no Todai** · News · Jan 01, 2027
 
-South Korean chip giant SK hynix Inc. said today it intends to splurge around $6.954 billion on new chipmaking equipment from Netherlands-based ASML Holding N.V. over the next two years.
+A cross-tenant authorization vulnerability in Foxit’s administration console exposed customers’ Microsoft 365 integration client secrets. An emergency patch fixes the flaw but does not invalidate exposed secrets, which customers must delete themselves.
 
-[Read article →](<https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/>)
-
----
-
-### 4. [CVE-2026-162556 - Tenda AC6 httpd formGetPortStatus stack-based overflow](<https://cvefeed.io/vuln/detail/CVE-2026-162556>)
-
-**Latest High/Critical Vulnerabilitiy Feed** · News · Dec 31, 2026
-
-CVE ID :CVE-2026-162556 Published : Dec. 31, 2026, 2 a.m. | 18 minutes ago Description :A vulnerability was determined in Tenda AC6 15.03.05.16. Impacted is the function formGetPortStatus of the component httpd. This manipulation of the argument wan.ipv6.en causes stack-based buffer overflow.
-
-[Read article →](<https://cvefeed.io/vuln/detail/CVE-2026-162556>)
+[Read article →](<https://joho-todai.com/en/foxit-vulnerability-microsoft-365-data-leak-manual-deletion/>)
 
 ---
 
-### 5. [Apex Neural Rendering 0.2.0 Targets DLSS Alternatives on GTX 16, Radeon, and Arc With Upscaling and Ray Reconstruction](<https://joho-todai.com/en/apex-neural-rendering-0-2-0-dlss-alternative/>)
+### 3. [You'll Need To Update Your Phone More Often Now](<https://tech.slashdot.org/story/26/12/31/027220/youll-need-to-update-your-phone-more-often-now>)
 
-**Joho no Todai** · Opinion · Dec 31, 2026
+**Slashdot** · News
 
-Apex Neural Rendering brings upscaling and ray reconstruction in DLSS-compatible games to GPUs beyond GeForce RTX. Developed by one person at a U.S.
+An anonymous reader quotes a report from Wired: Updating your phone can be annoying. It's about to get worse -- and you have AI to blame.
 
-[Read article →](<https://joho-todai.com/en/apex-neural-rendering-0-2-0-dlss-alternative/>)
+[Read article →](<https://tech.slashdot.org/story/26/12/31/027220/youll-need-to-update-your-phone-more-often-now>)
+
+---
+
+### 4. [ChatGPT Desktop Sent Working Code With Analytics Disabled; OpenAI Acknowledges June Bug and Disables Feature](<https://joho-todai.com/en/chatgpt-desktop-code-transmission-bug-openai-june/>)
+
+**Joho no Todai** · News · Jan 01, 2027
+
+Even with both privacy settings disabled, ChatGPT Desktop sent uncommitted repository code in full to OpenAI’s servers. Following the report, OpenAI disabled the feature and introduced server-side measures to discard the data.
+
+[Read article →](<https://joho-todai.com/en/chatgpt-desktop-code-transmission-bug-openai-june/>)
+
+---
+
+### 5. [FCC approves Starcloud’s plan to put 88,000 AI data center satellites into orbit](<https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/>)
+
+**SiliconANGLE** · News · Jan 01, 2027
+
+Starcloud Inc., a startup that’s trying to rival Elon Musk’s Space Exploration Technologies Corp. in the nascent orbital data center business, has just been granted approval by the Federal Communications Commission to blast 88,000 satellites into low Earth orbit.
+
+[Read article →](<https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/>)
 
 
 ---
 
-Updated 2026-12-31 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2027-01-01 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
