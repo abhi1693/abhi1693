@@ -91,55 +91,55 @@ Alongside it, I maintain:
 
 A fresh reading list from [DevFeed](https://devfeed.tech): five recent articles on software, tools, and the systems behind them.
 
-### 1. [Experiment Runs Debian User Space on Google’s Fuchsia OS, Including Unmodified Firefox](<https://joho-todai.com/en/google-fuchsia-debian-userspace-firefox/>)
+### 1. [ChatGPT Read Aloud Can Revert to Legacy Voices Only Until January 5: Setting Available on the Web Only](<https://joho-todai.com/en/chatgpt-voice-revert-january-5-deadline/>)
 
-**Joho no Todai** · News · Jan 01, 2027
+**Joho no Todai** · Article · Jan 02, 2027
 
-An independent project is running a Debian desktop on Google’s Fuchsia OS. Fuchsia handles requests from Linux applications, allowing Debian’s Firefox and Chromium packages to run unchanged.
+ChatGPT’s Read Aloud voices began changing on a rolling basis from December 15. Switching back to the old voices requires the web settings, and users will automatically move to the new voices after January 5.
 
-[Read article →](<https://joho-todai.com/en/google-fuchsia-debian-userspace-firefox/>)
-
----
-
-### 2. [Foxit Console Vulnerability Exposes Microsoft 365 Integration Secrets, Requiring Manual Deletion Even After Patching](<https://joho-todai.com/en/foxit-vulnerability-microsoft-365-data-leak-manual-deletion/>)
-
-**Joho no Todai** · News · Jan 01, 2027
-
-A cross-tenant authorization vulnerability in Foxit’s administration console exposed customers’ Microsoft 365 integration client secrets. An emergency patch fixes the flaw but does not invalidate exposed secrets, which customers must delete themselves.
-
-[Read article →](<https://joho-todai.com/en/foxit-vulnerability-microsoft-365-data-leak-manual-deletion/>)
+[Read article →](<https://joho-todai.com/en/chatgpt-voice-revert-january-5-deadline/>)
 
 ---
 
-### 3. [You'll Need To Update Your Phone More Often Now](<https://tech.slashdot.org/story/26/12/31/027220/youll-need-to-update-your-phone-more-often-now>)
+### 2. [Will the AI Bubble Pop in 2027?](<https://slashdot.org/story/26/12/31/0350209/will-the-ai-bubble-pop-in-2027>)
 
-**Slashdot** · News
+**Slashdot** · Opinion
 
-An anonymous reader quotes a report from Wired: Updating your phone can be annoying. It's about to get worse -- and you have AI to blame.
+"Are we in an AI bubble...? I would say unambiguously, yes." That's the opinion of the former chair of America's Securities and Exchange Commission (from 2021 to 2025) Gary Gensler, speaking earlier this month to Nobel Prize-winning economist Paul Krugman.
 
-[Read article →](<https://tech.slashdot.org/story/26/12/31/027220/youll-need-to-update-your-phone-more-often-now>)
-
----
-
-### 4. [ChatGPT Desktop Sent Working Code With Analytics Disabled; OpenAI Acknowledges June Bug and Disables Feature](<https://joho-todai.com/en/chatgpt-desktop-code-transmission-bug-openai-june/>)
-
-**Joho no Todai** · News · Jan 01, 2027
-
-Even with both privacy settings disabled, ChatGPT Desktop sent uncommitted repository code in full to OpenAI’s servers. Following the report, OpenAI disabled the feature and introduced server-side measures to discard the data.
-
-[Read article →](<https://joho-todai.com/en/chatgpt-desktop-code-transmission-bug-openai-june/>)
+[Read article →](<https://slashdot.org/story/26/12/31/0350209/will-the-ai-bubble-pop-in-2027>)
 
 ---
 
-### 5. [FCC approves Starcloud’s plan to put 88,000 AI data center satellites into orbit](<https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/>)
+### 3. [Torvalds Finds 22 Errors in 20 Linux Documentation Files With AI, Including Claims Wrong for 20 Years](<https://joho-todai.com/en/linux-ai-fact-check-22-errors-20-files/>)
 
-**SiliconANGLE** · News · Jan 01, 2027
+**Joho no Todai** · News · Jan 02, 2027
 
-Starcloud Inc., a startup that’s trying to rival Elon Musk’s Space Exploration Technologies Corp. in the nascent orbital data center business, has just been granted approval by the Federal Communications Commission to blast 88,000 satellites into low Earth orbit.
+An AI review commissioned by Linus Torvalds found 22 errors across 20 Linux kernel documentation files, including a 20-year-old claim that a limit of 2,048 was one million and sample code with reversed success and failure checks.
 
-[Read article →](<https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/>)
+[Read article →](<https://joho-todai.com/en/linux-ai-fact-check-22-errors-20-files/>)
+
+---
+
+### 4. [Iran’s Internet Nearly Shut Down as Connectivity Falls to 8%: About Seven Months After a Record 88-Day Blackout Ended](<https://joho-todai.com/en/iran-internet-shutdown-8-percent-connectivity/>)
+
+**Joho no Todai** · News · Jan 02, 2027
+
+Iran’s internet connectivity fell to 8% of normal levels, NetBlocks confirmed on January 2, 2027, JST, coinciding with new U.S. and Israeli military attacks. The renewed shutdown comes about seven months after the end of 2026’s 88-day blackout, the world’s longest.
+
+[Read article →](<https://joho-todai.com/en/iran-internet-shutdown-8-percent-connectivity/>)
+
+---
+
+### 5. [ChatGPT Desktop Can Read Files Outside the Work Folder Without Confirmation, Even With Full Access Disabled](<https://joho-todai.com/en/chatgpt-desktop-reads-files-outside-work-folder/>)
+
+**Joho no Todai** · Opinion · Jan 02, 2027
+
+Selecting a work folder in ChatGPT desktop does not prevent it from reading other files on the PC without confirmation: OpenAI’s sandbox intentionally permits broad reads while restricting writes. Users have also reported SSH private keys being read.
+
+[Read article →](<https://joho-todai.com/en/chatgpt-desktop-reads-files-outside-work-folder/>)
 
 
 ---
 
-Updated 2027-01-01 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
+Updated 2027-01-02 UTC · Refreshed daily through [DevFeed's public MCP](https://devfeed.tech/mcp).
